@@ -11,4 +11,4 @@ HND student in AI & Data Science (Welington College), looking for a remote inter
 All datasets are synthetic and created for learning.
 
 ## Contact
-Email: [add your email] | LinkedIn: [add link]
+Email: nawshardahamed2006@gmail.com | LinkedIn: [add link]
