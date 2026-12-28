@@ -1,0 +1,3021 @@
+order_id,date,branch,product,category,quantity,unit_price,discount,payment_method
+1001,2026-01-17,Dehiwala,Bottled Water,Beverages,3,100,0.0,Card
+1002,2026-05-20,Wellawatte,Notebook,Stationery,1,220,0.0,Cash
+1003,2026-04-28,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Cash
+1004,2026-03-20,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+1005,2026-03-19,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+1006,2026-06-04,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+1007,2026-01-16,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+1008,2026-05-06,Colombo 03,Chocolate Bar,Snacks,3,250,0.05,Mobile Pay
+1009,2026-02-06,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+1010,2026-01-17,Wellawatte,Bottled Water,Beverages,1,100,0.05,Cash
+1011,2026-04-05,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+1012,2026-06-25,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Cash
+1013,2026-05-13,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Mobile Pay
+1014,2026-05-18,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+1015,2026-05-10,Dehiwala,Soap,Personal Care,5,140,0.0,Cash
+1016,2026-05-22,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+1017,2026-04-03,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Mobile Pay
+1018,2026-01-24,Wellawatte,Notebook,Stationery,4,220,0.05,Mobile Pay
+1019,2026-06-01,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Card
+1020,2026-03-23,Dehiwala,Milk Powder 400g,Groceries,2,950,0.1,Cash
+1021,2026-04-01,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.1,Cash
+1022,2026-03-08,Dehiwala,Chocolate Bar,Snacks,3,250,0.05,Cash
+1023,2026-02-02,Dehiwala,Soap,Personal Care,4,140,0.0,Cash
+1024,2026-06-16,Colombo 03,Bottled Water,Beverages,3,100,0.05,Cash
+1025,2026-05-21,Colombo 03,Bottled Water,Beverages,5,100,0.05,Card
+1026,2026-04-26,Colombo 03,Milk Powder 400g,Groceries,5,950,0.05,Card
+1027,2026-03-14,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Mobile Pay
+1028,2026-05-29,Dehiwala,Chocolate Bar,Snacks,1,250,0.0,Cash
+1029,2026-04-09,Wellawatte,Milk Powder 400g,Groceries,3,950,0.1,Cash
+1030,2026-03-21,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+1031,2026-03-23,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1032,2026-02-10,Dehiwala,Milk Powder 400g,Groceries,2,950,0.0,Card
+1033,2026-01-17,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Card
+1034,2026-04-10,Dehiwala,Bottled Water,Beverages,3,100,0.0,Cash
+1035,2026-06-09,Colombo 03,Rice 5kg,Groceries,5,1200,0.1,Cash
+1036,2026-01-12,Wellawatte,Chocolate Bar,Snacks,2,250,0.05,Mobile Pay
+1037,2026-06-04,Dehiwala,Shampoo,Personal Care,4,650,0.05,Card
+1038,2026-05-29,Colombo 03,Bottled Water,Beverages,4,100,0.0,Card
+1039,2026-02-19,Wellawatte,Shampoo,Personal Care,5,650,0.0,Card
+1040,2026-04-24,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Card
+1041,2026-01-30,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+1042,2026-05-17,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Mobile Pay
+1043,2026-05-07,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+1044,2026-03-05,Colombo 03,Milk Powder 400g,Groceries,3,950,0.1,Cash
+1045,2026-01-13,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Cash
+1046,2026-06-24,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+1047,2026-03-22,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+1048,2026-06-10,Wellawatte,Bottled Water,Beverages,5,100,0.0,Cash
+1049,2026-05-03,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Card
+1050,2026-05-21,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+1051,2026-05-17,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Card
+1052,2026-02-05,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+1053,2026-03-07,Dehiwala,Biscuits Pack,Snacks,1,180,0.05,Cash
+1054,2026-03-26,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Cash
+1055,2026-03-31,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+1056,2026-01-08,Dehiwala,Bottled Water,Beverages,4,100,0.0,Card
+1057,2026-04-09,Colombo 03,Soap,Personal Care,5,140,0.0,Cash
+1058,2026-01-28,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Mobile Pay
+1059,2026-05-14,Wellawatte,Soft Drink 1L,Beverages,5,320,0.05,Cash
+1060,2026-05-03,Dehiwala,Soap,Personal Care,3,140,0.05,Card
+1061,2026-06-16,Dehiwala,Notebook,Stationery,4,220,0.0,Cash
+1062,2026-05-15,Dehiwala,Soft Drink 1L,Beverages,-1,320,0.0,Card
+1063,2026-03-07,Colombo 03,Soap,Personal Care,4,140,0.0,Card
+1064,2026-06-24,Dehiwala,Soap,Personal Care,2,140,0.0,Card
+1065,2026-03-15,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+1066,2026-02-28,Colombo 03,Chocolate Bar,Snacks,4,250,0.05,Cash
+1067,2026-06-12,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+1068,2026-03-08,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Mobile Pay
+1069,2026-01-14,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+1070,2026-03-26,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+1071,2026-05-24,Wellawatte,Biscuits Pack,Snacks,1,180,0.05,Card
+1072,2026-02-04,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1073,2026-03-25,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1074,2026-01-24,Colombo 03,Shampoo,Personal Care,4,650,0.0,Cash
+1075,2026-05-04,Colombo 03,Rice 5kg,Groceries,3,1200,0.05,Card
+1076,2026-03-27,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+1077,2026-03-01,Dehiwala,Shampoo,Personal Care,4,650,0.0,Cash
+1078,2026-02-10,Colombo 03,Shampoo,Personal Care,1,650,0.0,Mobile Pay
+1079,2026-04-12,Wellawatte,Notebook,Stationery,1,220,0.0,Cash
+1080,2026-05-01,Wellawatte,Soap,Personal Care,2,140,0.05,Cash
+1081,2026-06-19,Colombo 03,Soap,Personal Care,5,140,0.0,Mobile Pay
+1082,2026-03-20,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+1083,2026-01-29,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+1084,2026-05-30,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+1085,2026-04-24,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+1086,2026-05-07,Wellawatte,Soap,Personal Care,5,140,0.05,Card
+1087,2026-01-18,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+1088,2026-02-26,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1089,2026-05-19,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+1090,2026-05-30,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Card
+1091,2026-03-20,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Card
+1092,2026-05-25,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Cash
+1093,2026-06-01,Wellawatte,Notebook,Stationery,4,220,0.0,Cash
+1094,2026-03-11,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+1095,2026-06-11,Wellawatte,Shampoo,Personal Care,2,650,0.1,
+1096,2026-02-21,Colombo 03,Bottled Water,Beverages,2,100,0.0,Cash
+1097,2026-02-13,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Cash
+1098,2026-05-03,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+1099,2026-04-25,Colombo 03,Shampoo,Personal Care,3,650,0.0,Mobile Pay
+1100,2026-01-26,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+1101,2026-05-30,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+1102,2026-02-05,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Cash
+1103,2026-05-25,Colombo 03,Bottled Water,Beverages,3,100,0.05,Cash
+1104,2026-01-02,Colombo 03,Shampoo,Personal Care,4,650,0.05,Card
+1105,2026-05-24,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+1106,2026-05-22,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.1,Card
+1107,2026-05-21,Wellawatte,Notebook,Stationery,3,220,0.1,Card
+1108,2026-04-30,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1109,2026-03-26,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Cash
+1110,2026-05-07,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1111,2026-02-19,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+1112,2026-05-21,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+1113,2026-04-11,Colombo 03,Bottled Water,Beverages,5,100,0.0,Card
+1114,2026-03-24,Colombo 03,Biscuits Pack,Snacks,4,180,0.1,Cash
+1115,2026-04-02,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+1116,2026-04-13,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1117,2026-01-07,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+1118,2026-01-26,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Card
+1119,2026-02-14,Colombo 03,Notebook,Stationery,2,220,0.05,Cash
+1120,2026-01-21,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+1121,2026-03-21,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1122,2026-05-01,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Card
+1123,2026-04-28,Dehiwala,Shampoo,Personal Care,5,650,0.0,Cash
+1124,2026-03-26,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Mobile Pay
+1125,2026-06-03,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+1126,2026-04-12,Dehiwala,Bottled Water,Beverages,2,100,0.0,Mobile Pay
+1127,2026-01-15,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+1128,2026-05-18,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Card
+1129,2026-04-14,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+1130,2026-04-25,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+1131,2026-04-12,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+1132,2026-04-10,Colombo 03,Soap,Personal Care,4,140,0.0,Cash
+1133,2026-01-17,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Cash
+1134,2026-04-11,Colombo 03,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+1135,2026-05-24,Wellawatte,Notebook,Stationery,2,220,0.0,Mobile Pay
+1136,2026-02-24,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Card
+1137,2026-04-19,Colombo 03,Biscuits Pack,Snacks,4,180,0.1,Cash
+1138,2026-01-06,Colombo 03,Soap,Personal Care,3,140,0.0,Card
+1139,2026-03-04,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+1140,2026-03-20,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+1141,2026-06-26,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+1142,2026-02-08,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Card
+1143,2026-02-19,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Mobile Pay
+1144,2026-03-15,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+1145,2026-06-28,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Cash
+1146,2026-06-03,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+1147,2026-01-07,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1148,2026-02-12,Colombo 03,Shampoo,Personal Care,2,650,0.0,Card
+1149,2026-05-28,Wellawatte,Soap,Personal Care,3,140,0.05,Cash
+1150,2026-01-11,Wellawatte,Shampoo,Personal Care,5,650,0.0,Card
+1151,2026-06-04,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.05,Cash
+1152,2026-02-20,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Mobile Pay
+1153,2026-06-15,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+1154,2026-02-22,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Card
+1155,2026-03-20,Colombo 03,Notebook,Stationery,5,220,0.0,Card
+1156,2026-04-30,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Cash
+1157,2026-01-23,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+1158,2026-04-11,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+1159,2026-04-01,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+1160,2026-05-22,Wellawatte,Rice 5kg,Groceries,1,1200,0.1,Mobile Pay
+1161,2026-06-29,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+1162,2026-04-30,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Card
+1163,2026-03-15,Colombo 03,Shampoo,Personal Care,4,650,0.0,Cash
+1164,2026-03-15,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+1165,2026-03-17,Colombo 03,Soap,Personal Care,5,140,0.05,Cash
+1166,2026-05-27,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+1167,2026-02-27,Colombo 03,Shampoo,Personal Care,4,650,0.0,Cash
+1168,2026-01-31,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+1169,2026-03-02,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+1170,2026-01-05,Wellawatte,Soap,Personal Care,4,140,0.0,Card
+1171,2026-01-20,Wellawatte,Biscuits Pack,Snacks,3,180,0.1,Card
+1172,2026-01-17,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Mobile Pay
+1173,2026-05-19,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+1174,2026-05-11,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Card
+1175,2026-05-06,Dehiwala,Shampoo,Personal Care,3,650,0.0,Mobile Pay
+1176,2026-03-25,Dehiwala,Soap,Personal Care,5,140,0.1,Cash
+1177,2026-05-10,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+1178,2026-01-30,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+1179,2026-06-12,Dehiwala,Soap,Personal Care,1,140,0.0,Cash
+1180,2026-04-01,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Cash
+1181,2026-06-18,Wellawatte,Bottled Water,Beverages,5,100,0.0,Cash
+1182,2026-01-28,Wellawatte,Shampoo,Personal Care,2,650,0.0,Mobile Pay
+1183,2026-03-31,Wellawatte,Bottled Water,Beverages,5,100,0.05,Mobile Pay
+1184,2026-05-06,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+1185,2026-03-31,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Card
+1186,2026-03-22, wellawatte ,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1187,2026-01-30,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+1188,2026-03-10,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+1189,2026-02-12,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1190,2026-02-24,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+1191,2026-05-04,Colombo 03,Shampoo,Personal Care,1,650,0.05,Card
+1192,2026-04-24,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+1193,2026-04-20,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+1194,2026-03-07,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+1195,2026-06-22,Colombo 03,Bottled Water,Beverages,2,100,0.0,Cash
+1196,2026-01-16,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Cash
+1197,2026-03-03,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Cash
+1198,2026-01-22,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+1199,2026-03-03,Wellawatte,Notebook,Stationery,1,220,0.0,Card
+1200,2026-06-23,Colombo 03,Bottled Water,Beverages,2,100,0.1,Card
+1201,2026-03-07,Wellawatte,Soap,Personal Care,3,140,0.0,Mobile Pay
+1202,2026-06-13,Dehiwala,Notebook,Stationery,4,220,0.0,Card
+1203,2026-03-31,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Card
+1204,2026-05-06,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+1205,2026-03-24,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Card
+1206,2026-02-17,Dehiwala,Notebook,Stationery,5,220,0.0,Card
+1207,2026-05-18,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Cash
+1208,2026-06-24,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Cash
+1209,2026-02-17,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+1210,2026-05-21,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.05,Cash
+1211,2026-02-17,Dehiwala,Shampoo,Personal Care,4,650,0.0,Card
+1212,2026-05-10,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1213,2026-05-23,Wellawatte,Notebook,Stationery,5,220,0.0,Card
+1214,2026-03-22,Wellawatte,Soap,Personal Care,5,140,0.0,Mobile Pay
+1215,2026-05-13,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+1216,2026-02-19,Colombo 03,Bottled Water,Beverages,2,100,0.0,Cash
+1217,2026-01-15,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Cash
+1218,2026-01-18,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1219,2026-03-22,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+1220,2026-06-12, wellawatte ,Shampoo,Personal Care,5,650,0.0,Card
+1221,2026-01-23,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Card
+1222,2026-03-24,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+1223,2026-05-07,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+1224,2026-02-06,Colombo 03,Soft Drink 1L,Beverages,2,320,0.0,Card
+1225,2026-05-10, wellawatte ,Chocolate Bar,Snacks,1,250,0.0,Cash
+1226,2026-02-25,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+1227,2026-05-26,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Cash
+1228,2026-04-15,Dehiwala,Soap,Personal Care,3,140,0.0,Card
+1229,2026-04-09,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Mobile Pay
+1230,2026-02-01,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Card
+1231,2026-03-25,Wellawatte,Notebook,Stationery,3,220,0.05,Card
+1232,2026-06-04,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Mobile Pay
+1233,2026-01-04,Colombo 03,Bottled Water,Beverages,3,100,0.05,Cash
+1234,2026-05-17,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+1235,2026-03-30,Wellawatte,Soap,Personal Care,3,140,0.0,Mobile Pay
+1236,2026-05-10,Wellawatte,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+1237,2026-04-30,Wellawatte,Soap,Personal Care,3,140,0.0,Card
+1238,2026-03-19,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+1239,2026-02-25,Dehiwala,Chocolate Bar,Snacks,4,250,0.05,Mobile Pay
+1240,2026-04-23,Dehiwala,Bottled Water,Beverages,3,100,0.0,Card
+1241,2026-01-26,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+1242,2026-04-16,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1243,2026-01-18,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+1244,2026-04-27,Wellawatte,Notebook,Stationery,5,220,0.0,Mobile Pay
+1245,2026-04-24,Wellawatte,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+1246,2026-01-16,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Card
+1247,2026-05-17,Colombo 03,Bottled Water,Beverages,5,100,0.1,Card
+1248,2026-03-16,Wellawatte,Chocolate Bar,Snacks,5,250,0.1,Card
+1249,2026-05-22,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Card
+1250,2026-01-08,Dehiwala,Chocolate Bar,Snacks,1,250,0.0,Cash
+1251,2026-02-02,Wellawatte,Soft Drink 1L,Beverages,-1,320,0.05,Cash
+1252,2026-03-30,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1253,2026-02-03,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+1254,2026-03-01,Dehiwala,Shampoo,Personal Care,5,650,0.0,Cash
+1255,2026-04-29,Dehiwala,Biscuits Pack,Snacks,5,180,0.05,Cash
+1256,2026-01-27,Wellawatte,Soft Drink 1L,Beverages,2,320,0.05,Mobile Pay
+1257,2026-05-02,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Card
+1258,2026-01-19,Dehiwala,Notebook,Stationery,1,220,0.0,Cash
+1259,2026-02-01,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+1260,2026-04-16,Wellawatte,Soap,Personal Care,2,140,0.0,Card
+1261,2026-05-23,Dehiwala,Biscuits Pack,Snacks,2,180,0.05,Cash
+1262,2026-01-31,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Cash
+1263,2026-02-23,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+1264,2026-06-16,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Cash
+1265,2026-06-28,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Card
+1266,2026-04-15,Colombo 03,Rice 5kg,Groceries,2,1200,0.05,Cash
+1267,2026-03-22,Colombo 03,Notebook,Stationery,3,220,0.0,Card
+1268,2026-03-04,Dehiwala,Rice 5kg,Groceries,2,1200,0.05,Cash
+1269,2026-04-21,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Cash
+1270,2026-04-17,Dehiwala,Shampoo,Personal Care,4,650,0.0,Cash
+1271,2026-02-23,Wellawatte,Soft Drink 1L,Beverages,-1,320,0.0,Mobile Pay
+1272,2026-01-05,Dehiwala,Bottled Water,Beverages,1,100,0.0,Cash
+1273,2026-01-28,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Cash
+1274,2026-06-22,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+1275,2026-03-17,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Card
+1276,2026-03-28,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Cash
+1277,2026-03-26,Dehiwala,Bottled Water,Beverages,1,100,0.0,Mobile Pay
+1278,2026-05-21,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Card
+1279,2026-01-12,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+1280,2026-01-15, wellawatte ,Chocolate Bar,Snacks,2,250,0.0,Card
+1281,2026-02-19,Dehiwala,Milk Powder 400g,Groceries,3,950,0.0,Cash
+1282,2026-03-29,Dehiwala,Shampoo,Personal Care,2,650,0.0,Mobile Pay
+1283,2026-05-01,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Mobile Pay
+1284,2026-03-30,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+1285,2026-03-21,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.05,Card
+1286,2026-06-18,Wellawatte,Shampoo,Personal Care,3,650,0.0,Cash
+1287,2026-01-29,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Card
+1288,2026-04-13,Colombo 03,Bottled Water,Beverages,1,100,0.1,Card
+1289,2026-04-08,Wellawatte,Soap,Personal Care,2,140,0.0,Mobile Pay
+1290,2026-03-27,Wellawatte,Rice 5kg,Groceries,2,1200,0.05,Cash
+1291,2026-05-26,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+1292,2026-02-18,Dehiwala,Biscuits Pack,Snacks,5,180,0.1,Card
+1293,2026-06-21,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.05,Cash
+1294,2026-03-01,Wellawatte,Bottled Water,Beverages,5,100,0.1,Card
+1295,2026-04-09,Wellawatte,Soap,Personal Care,1,140,0.0,Card
+1296,2026-04-04,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+1297,2026-06-02,Wellawatte,Soft Drink 1L,Beverages,4,320,0.05,Mobile Pay
+1298,2026-03-21,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1299,2026-02-21, wellawatte ,Soft Drink 1L,Beverages,5,320,0.0,Cash
+1300,2026-01-04,Wellawatte,Soft Drink 1L,Beverages,3,320,0.1,Cash
+1301,2026-03-07,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Cash
+1302,2026-05-29,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Cash
+1303,2026-01-02,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+1304,2026-06-11,Colombo 03,Bottled Water,Beverages,5,100,0.0,Cash
+1305,2026-04-08,Wellawatte,Bottled Water,Beverages,3,100,0.0,
+1306,2026-01-26,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+1307,2026-02-24,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+1308,2026-04-10,Dehiwala,Chocolate Bar,Snacks,1,250,0.05,Mobile Pay
+1309,2026-02-26,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+1310,2026-01-20,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Cash
+1311,2026-04-30,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Mobile Pay
+1312,2026-05-02,Colombo 03,Chocolate Bar,Snacks,5,250,0.05,Cash
+1313,2026-01-22,Wellawatte,Bottled Water,Beverages,3,100,0.1,Cash
+1314,2026-02-20,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+1315,2026-02-13,Wellawatte,Shampoo,Personal Care,1,650,0.0,Card
+1316,2026-04-29,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1317,2026-05-12,Dehiwala,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+1318,2026-05-11,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+1319,2026-06-18,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Cash
+1320,2026-05-19,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+1321,2026-02-27,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+1322,2026-01-20,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,
+1323,2026-04-21,Wellawatte,Chocolate Bar,Snacks,5,250,0.05,Cash
+1324,2026-06-14,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+1325,2026-06-25,Colombo 03,Bottled Water,Beverages,3,100,0.0,Cash
+1326,2026-02-11,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Cash
+1327,2026-02-12,Colombo 03,Chocolate Bar,Snacks,1,250,0.05,Card
+1328,2026-01-07,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Cash
+1329,2026-01-26,Wellawatte,Soap,Personal Care,3,140,0.0,Cash
+1330,2026-04-10,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Card
+1331,2026-04-09,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+1332,2026-03-08,Wellawatte,Notebook,Stationery,3,220,0.1,Card
+1333,2026-02-25,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Card
+1334,2026-05-30,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Cash
+1335,2026-03-24,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+1336,2026-05-26,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Cash
+1337,2026-06-23,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+1338,2026-02-27,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Card
+1339,2026-02-06,Colombo 03,Bottled Water,Beverages,4,100,0.0,Card
+1340,2026-06-21,Wellawatte,Bottled Water,Beverages,2,100,0.0,Card
+1341,2026-04-25,Wellawatte,Rice 5kg,Groceries,4,1200,0.05,Cash
+1342,2026-02-22,Wellawatte,Soft Drink 1L,Beverages,1,320,0.05,Mobile Pay
+1343,2026-04-22, wellawatte ,Milk Powder 400g,Groceries,3,950,0.05,Cash
+1344,2026-04-03,Wellawatte,Notebook,Stationery,2,220,0.0,Mobile Pay
+1345,2026-06-12,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+1346,2026-02-16,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1347,2026-06-28,Wellawatte,Biscuits Pack,Snacks,5,180,0.1,Cash
+1348,2026-06-18,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Cash
+1349,2026-02-02,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+1350,2026-01-30,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+1351,2026-04-06,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Mobile Pay
+1352,2026-01-09,Colombo 03,Soap,Personal Care,1,140,0.05,Card
+1353,2026-02-23,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Cash
+1354,2026-03-20,Colombo 03,Bottled Water,Beverages,1,100,0.0,Card
+1355,2026-06-24,Colombo 03,Shampoo,Personal Care,3,650,0.0,Cash
+1356,2026-06-28,Wellawatte,Notebook,Stationery,1,220,0.0,Cash
+1357,2026-01-28,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Mobile Pay
+1358,2026-06-10,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.1,Cash
+1359,2026-01-17,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Mobile Pay
+1360,2026-05-15,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+1361,2026-06-02,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+1362,2026-06-10,Wellawatte,Notebook,Stationery,5,220,0.0,Card
+1363,2026-02-10,Colombo 03,Notebook,Stationery,5,220,0.0,Cash
+1364,2026-06-10,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Card
+1365,2026-01-21,Dehiwala,Soft Drink 1L,Beverages,2,320,0.05,Mobile Pay
+1366,2026-04-04,Wellawatte,Soap,Personal Care,4,140,0.0,Mobile Pay
+1367,2026-03-26,Colombo 03,Soap,Personal Care,2,140,0.0,Mobile Pay
+1368,2026-02-26,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1369,2026-01-04,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Card
+1370,2026-05-19,Dehiwala,Shampoo,Personal Care,5,650,0.0,Cash
+1371,2026-03-02,Dehiwala,Biscuits Pack,Snacks,2,180,0.05,Mobile Pay
+1372,2026-04-30,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1373,2026-03-15,Colombo 03,Notebook,Stationery,1,220,0.1,Cash
+1374,2026-03-09,Dehiwala,Notebook,Stationery,2,220,0.0,Cash
+1375,2026-06-09,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+1376,2026-01-18,Wellawatte,Shampoo,Personal Care,3,650,0.0,Cash
+1377,2026-05-13,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+1378,2026-05-15,Wellawatte,Biscuits Pack,Snacks,5,180,0.05,Mobile Pay
+1379,2026-03-10,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Card
+1380,2026-02-17,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+1381,2026-01-01,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Card
+1382,2026-06-18,Wellawatte,Soft Drink 1L,Beverages,3,320,0.05,Cash
+1383,2026-06-20,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Card
+1384,2026-02-13,Dehiwala,Bottled Water,Beverages,2,100,0.0,Cash
+1385,2026-01-06,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Card
+1386,2026-01-23,Colombo 03,Biscuits Pack,Snacks,4,180,0.05,Cash
+1387,2026-01-13,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Cash
+1388,2026-05-30,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Card
+1389,2026-06-10,Wellawatte,Soap,Personal Care,3,140,0.1,Card
+1390,2026-01-28,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Card
+1391,2026-05-15,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1392,2026-02-02,Dehiwala,Bottled Water,Beverages,4,100,0.0,Card
+1393,2026-03-08,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Card
+1394,2026-04-18,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Cash
+1395,2026-05-10,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Cash
+1396,2026-06-07,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Cash
+1397,2026-01-09,Colombo 03,Soft Drink 1L,Beverages,2,320,0.0,Cash
+1398,2026-02-05,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+1399,2026-02-20,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Cash
+1400,2026-02-25,Colombo 03,Rice 5kg,Groceries,4,1200,0.05,Card
+1401,2026-06-29,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Card
+1402,2026-05-20,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Card
+1403,2026-02-27,Colombo 03,Shampoo,Personal Care,5,650,0.0,Card
+1404,2026-06-24,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Cash
+1405,2026-03-31,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Mobile Pay
+1406,2026-04-01,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Card
+1407,2026-03-20,Colombo 03,Chocolate Bar,Snacks,5,250,0.1,Card
+1408,2026-01-26,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+1409,2026-06-18,Colombo 03,Shampoo,Personal Care,2,650,0.0,Card
+1410,2026-01-03,Colombo 03,Soap,Personal Care,1,140,0.0,Card
+1411,2026-02-01,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Card
+1412,2026-02-11,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Card
+1413,2026-02-20,Wellawatte,Soap,Personal Care,5,140,0.0,Mobile Pay
+1414,2026-01-24,Dehiwala,Soft Drink 1L,Beverages,1,320,0.1,Mobile Pay
+1415,2026-01-04,Dehiwala,Milk Powder 400g,Groceries,3,950,0.0,Card
+1416,2026-05-02,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+1417,2026-06-24,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+1418,2026-01-22,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+1419,2026-02-23,Colombo 03,Soft Drink 1L,Beverages,1,320,0.05,Card
+1420,2026-04-02,Dehiwala,Notebook,Stationery,2,220,0.0,Cash
+1421,2026-06-16,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+1422,2026-05-05,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Cash
+1423,2026-05-18,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+1424,2026-04-15,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1425,2026-03-17,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1426,2026-02-05,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+1427,2026-06-05,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Card
+1428,2026-05-25,Wellawatte,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+1429,2026-01-05,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Mobile Pay
+1430,2026-05-09,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+1431,2026-01-16,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1432,2026-05-14,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+1433,2026-05-29,Colombo 03,Bottled Water,Beverages,5,100,0.0,Cash
+1434,2026-01-24,Colombo 03,Shampoo,Personal Care,2,650,0.05,Mobile Pay
+1435,2026-03-20,Dehiwala,Bottled Water,Beverages,3,100,0.0,Card
+1436,2026-01-23,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Card
+1437,2026-04-13,Wellawatte,Chocolate Bar,Snacks,-1,250,0.0,Cash
+1438,2026-06-16,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1439,2026-01-15,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.05,Card
+1440,2026-03-13,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+1441,2026-06-25,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+1442,2026-02-24,Dehiwala,Chocolate Bar,Snacks,3,250,0.05,Card
+1443,2026-01-24,Colombo 03,Biscuits Pack,Snacks,1,180,0.05,Cash
+1444,2026-03-29,Wellawatte,Milk Powder 400g,Groceries,3,950,0.05,Cash
+1445,2026-04-02,Colombo 03,Shampoo,Personal Care,4,650,0.0,Cash
+1446,2026-04-30,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+1447,2026-02-26,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+1448,2026-06-22,Colombo 03,Soap,Personal Care,4,140,0.0,Card
+1449,2026-04-04,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+1450,2026-02-21,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+1451,2026-06-22,Dehiwala,Notebook,Stationery,4,220,0.0,Cash
+1452,2026-06-16,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Mobile Pay
+1453,2026-03-31,Dehiwala,Bottled Water,Beverages,4,100,0.0,Card
+1454,2026-01-05,Colombo 03,Notebook,Stationery,5,220,0.0,Card
+1455,2026-04-18,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+1456,2026-04-10,Wellawatte,Notebook,Stationery,2,220,0.0,Mobile Pay
+1457,2026-01-27,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,
+1458,2026-04-25,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+1459,2026-06-01,Colombo 03,Shampoo,Personal Care,4,650,0.0,Card
+1460,2026-01-20,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1461,2026-05-11,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+1462,2026-01-26,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1463,2026-05-15,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1464,2026-03-17,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Cash
+1465,2026-01-02,Dehiwala,Bottled Water,Beverages,1,100,0.0,Mobile Pay
+1466,2026-06-23,Wellawatte,Rice 5kg,Groceries,2,1200,0.05,Card
+1467,2026-01-30,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+1468,2026-04-18,Colombo 03,Shampoo,Personal Care,2,650,0.0,Cash
+1469,2026-02-02,Colombo 03,Chocolate Bar,Snacks,5,250,0.1,Cash
+1470,2026-06-17,Wellawatte,Chocolate Bar,Snacks,5,250,0.05,Cash
+1471,2026-05-13,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Card
+1472,2026-05-25,Wellawatte,Notebook,Stationery,4,220,0.0,Cash
+1473,2026-03-19,Wellawatte,Bottled Water,Beverages,4,100,0.1,Cash
+1474,2026-03-26,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Cash
+1475,2026-04-25,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Card
+1476,2026-05-22,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+1477,2026-06-02,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Card
+1478,2026-01-04,Dehiwala,Notebook,Stationery,1,220,0.0,Card
+1479,2026-04-30,Wellawatte,Bottled Water,Beverages,2,100,0.0,Mobile Pay
+1480,2026-01-20,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1481,2026-02-21,Dehiwala,Soap,Personal Care,3,140,0.0,Mobile Pay
+1482,2026-05-30,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Card
+1483,2026-02-15,Dehiwala,Soap,Personal Care,1,140,0.05,Cash
+1484,2026-05-24,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+1485,2026-03-25,Colombo 03,Soft Drink 1L,Beverages,3,320,0.1,Card
+1486,2026-02-11,Wellawatte,Soap,Personal Care,4,140,0.05,Card
+1487,2026-03-02,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1488,2026-04-06,Colombo 03,Bottled Water,Beverages,2,100,0.0,Cash
+1489,2026-05-18,Dehiwala,Notebook,Stationery,3,220,0.0,Mobile Pay
+1490,2026-04-20,Dehiwala,Milk Powder 400g,Groceries,1,950,0.1,Cash
+1491,2026-06-17,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+1492,2026-06-06,Dehiwala,Bottled Water,Beverages,1,100,0.0,Cash
+1493,2026-05-16,Dehiwala,Biscuits Pack,Snacks,3,180,0.05,Cash
+1494,2026-04-19,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Mobile Pay
+1495,2026-02-22,Wellawatte,Chocolate Bar,Snacks,3,250,0.05,Card
+1496,2026-03-16,Wellawatte,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+1497,2026-01-22,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1498,2026-03-09,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+1499,2026-06-16,Dehiwala,Shampoo,Personal Care,5,650,0.0,Cash
+1500,2026-03-18, wellawatte ,Chocolate Bar,Snacks,1,250,0.0,Cash
+1501,2026-01-21,Colombo 03,Shampoo,Personal Care,5,650,0.05,Card
+1502,2026-04-28,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+1503,2026-06-23,Colombo 03,Notebook,Stationery,2,220,0.0,Cash
+1504,2026-06-06,Wellawatte,Soft Drink 1L,Beverages,3,320,0.05,Mobile Pay
+1505,2026-02-19,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Card
+1506,2026-03-23,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+1507,2026-04-06,Colombo 03,Chocolate Bar,Snacks,1,250,0.1,Card
+1508,2026-02-14,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Card
+1509,2026-02-18,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+1510,2026-02-12,Wellawatte,Bottled Water,Beverages,5,100,0.0,
+1511,2026-06-29,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Cash
+1512,2026-05-15,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+1513,2026-06-01,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Cash
+1514,2026-05-27,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Card
+1515,2026-06-22,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+1516,2026-01-19,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Card
+1517,2026-06-08,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+1518,2026-01-12,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+1519,2026-03-27,Wellawatte,Soft Drink 1L,Beverages,-1,320,0.0,Cash
+1520,2026-04-17,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+1521,2026-03-06,Dehiwala,Soft Drink 1L,Beverages,2,320,0.1,
+1522,2026-01-27,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Card
+1523,2026-02-04,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Mobile Pay
+1524,2026-05-29,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+1525,2026-02-27,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+1526,2026-02-25,Colombo 03,Biscuits Pack,Snacks,5,180,0.1,Cash
+1527,2026-06-16,Colombo 03,Shampoo,Personal Care,5,650,0.0,Card
+1528,2026-01-26,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+1529,2026-06-14,Dehiwala,Chocolate Bar,Snacks,1,250,0.0,Card
+1530,2026-06-15,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1531,2026-04-18,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+1532,2026-01-30,Colombo 03,Chocolate Bar,Snacks,2,250,0.1,Card
+1533,2026-01-29,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+1534,2026-02-21,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Cash
+1535,2026-04-14,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Cash
+1536,2026-01-28,Wellawatte,Shampoo,Personal Care,3,650,0.0,Mobile Pay
+1537,2026-03-24,Dehiwala,Notebook,Stationery,4,220,0.0,Cash
+1538,2026-01-21,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Card
+1539,2026-04-08,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+1540,2026-01-04,Wellawatte,Bottled Water,Beverages,4,100,0.0,Card
+1541,2026-05-08,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.05,Cash
+1542,2026-01-10,Dehiwala,Shampoo,Personal Care,4,650,0.0,Card
+1543,2026-02-05,Wellawatte,Soft Drink 1L,Beverages,2,320,0.1,Cash
+1544,2026-02-01,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+1545,2026-05-30,Colombo 03,Notebook,Stationery,4,220,0.0,Cash
+1546,2026-01-10,Wellawatte,Rice 5kg,Groceries,1,1200,0.05,Card
+1547,2026-03-19,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Mobile Pay
+1548,2026-04-17,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1549,2026-04-03,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Cash
+1550,2026-05-03,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+1551,2026-05-25,Dehiwala,Notebook,Stationery,4,220,0.05,Card
+1552,2026-03-12,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+1553,2026-05-30,Colombo 03,Chocolate Bar,Snacks,3,250,0.05,Card
+1554,2026-02-27,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+1555,2026-06-27,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+1556,2026-04-01,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Cash
+1557,2026-05-13,Wellawatte,Notebook,Stationery,4,220,0.05,Cash
+1558,2026-06-07,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+1559,2026-05-23,Colombo 03,Milk Powder 400g,Groceries,4,950,0.05,Card
+1560,2026-06-03,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+1561,2026-04-07,Colombo 03,Notebook,Stationery,3,220,0.0,Cash
+1562,2026-01-08,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1563,2026-03-30,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Card
+1564,2026-02-02,Colombo 03,Rice 5kg,Groceries,5,1200,0.1,Mobile Pay
+1565,2026-06-10,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+1566,2026-02-12,Colombo 03,Soap,Personal Care,5,140,0.0,Cash
+1567,2026-02-11,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Cash
+1568,2026-02-14,Dehiwala,Notebook,Stationery,3,220,0.0,Cash
+1569,2026-04-26,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+1570,2026-04-13,Colombo 03,Chocolate Bar,Snacks,5,250,0.05,Cash
+1571,2026-06-20,Wellawatte,Soap,Personal Care,5,140,0.0,Card
+1572,2026-03-16,Colombo 03,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+1573,2026-02-20,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+1574,2026-01-09,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+1575,2026-01-02,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+1576,2026-03-09,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+1577,2026-06-16,Wellawatte,Notebook,Stationery,2,220,0.0,Cash
+1578,2026-04-05,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Mobile Pay
+1579,2026-06-10,Wellawatte,Biscuits Pack,Snacks,1,180,0.1,Cash
+1580,2026-01-19,Wellawatte,Rice 5kg,Groceries,4,1200,0.1,Cash
+1581,2026-01-17,Colombo 03,Biscuits Pack,Snacks,3,180,0.05,Cash
+1582,2026-05-31,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+1583,2026-01-20,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+1584,2026-01-10,Dehiwala,Milk Powder 400g,Groceries,1,950,0.0,Card
+1585,2026-03-14,Dehiwala,Bottled Water,Beverages,4,100,0.0,Card
+1586,2026-06-16,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1587,2026-05-05,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+1588,2026-01-18,Colombo 03,Biscuits Pack,Snacks,5,180,0.1,Cash
+1589,2026-05-31,Dehiwala,Bottled Water,Beverages,3,100,0.05,Card
+1590,2026-06-01,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Card
+1591,2026-05-25,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Card
+1592,2026-06-12,Wellawatte,Soap,Personal Care,1,140,0.0,Mobile Pay
+1593,2026-02-13,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Card
+1594,2026-06-26,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.05,Cash
+1595,2026-02-27,Colombo 03,Soap,Personal Care,3,140,0.1,Card
+1596,2026-05-25,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Card
+1597,2026-04-15,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+1598,2026-05-21,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Cash
+1599,2026-04-24,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Card
+1600,2026-04-26,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1601,2026-04-21,Colombo 03,Bottled Water,Beverages,3,100,0.0,Card
+1602,2026-05-21,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+1603,2026-05-14,Colombo 03,Shampoo,Personal Care,1,650,0.0,Mobile Pay
+1604,2026-01-25,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+1605,2026-05-29,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1606,2026-04-07,Dehiwala,Bottled Water,Beverages,1,100,0.0,Card
+1607,2026-02-28,Colombo 03,Bottled Water,Beverages,2,100,0.05,Card
+1608,2026-04-03,Colombo 03,Notebook,Stationery,3,220,0.0,Mobile Pay
+1609,2026-06-24,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+1610,2026-06-04,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+1611,2026-05-31,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Card
+1612,2026-03-25,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+1613,2026-05-22,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Cash
+1614,2026-03-11,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Card
+1615,2026-05-04,Wellawatte,Rice 5kg,Groceries,4,1200,0.1,Cash
+1616,2026-04-26,Wellawatte,Soap,Personal Care,3,140,0.0,Card
+1617,2026-02-14,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+1618,2026-02-17,Wellawatte,Rice 5kg,Groceries,3,1200,0.05,Cash
+1619,2026-01-12,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Cash
+1620,2026-01-26,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+1621,2026-03-20,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.05,Card
+1622,2026-03-28,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Card
+1623,2026-01-30,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+1624,2026-03-17,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Card
+1625,2026-04-19,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Mobile Pay
+1626,2026-02-11,Colombo 03,Biscuits Pack,Snacks,3,180,0.05,Card
+1627,2026-03-02, wellawatte ,Biscuits Pack,Snacks,2,180,0.0,Card
+1628,2026-03-08,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+1629,2026-04-01,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+1630,2026-03-07,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,
+1631,2026-05-13,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+1632,2026-02-28,Dehiwala,Bottled Water,Beverages,1,100,0.0,Card
+1633,2026-03-20,Wellawatte,Notebook,Stationery,2,220,0.05,Mobile Pay
+1634,2026-03-10,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+1635,2026-02-02,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+1636,2026-05-04,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+1637,2026-02-12,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+1638,2026-02-23,Dehiwala,Bottled Water,Beverages,3,100,0.0,Card
+1639,2026-05-23,Colombo 03,Bottled Water,Beverages,5,100,0.0,Card
+1640,2026-06-20,Wellawatte,Shampoo,Personal Care,3,650,0.0,Cash
+1641,2026-05-01,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+1642,2026-06-14,Wellawatte,Biscuits Pack,Snacks,4,180,0.05,Card
+1643,2026-06-03,Dehiwala,Bottled Water,Beverages,3,100,0.0,Cash
+1644,2026-03-28,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+1645,2026-05-19,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+1646,2026-03-01,Colombo 03,Soap,Personal Care,4,140,0.0,Mobile Pay
+1647,2026-03-24,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+1648,2026-04-07,Colombo 03,Notebook,Stationery,4,220,0.0,Cash
+1649,2026-06-22,Wellawatte,Bottled Water,Beverages,5,100,0.05,Cash
+1650,2026-06-02,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Cash
+1651,2026-03-30,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Cash
+1652,2026-04-28,Dehiwala,Rice 5kg,Groceries,3,1200,0.1,Card
+1653,2026-02-06,Wellawatte,Bottled Water,Beverages,5,100,0.0,Cash
+1654,2026-05-25,Colombo 03,Shampoo,Personal Care,1,650,0.0,Card
+1655,2026-04-10,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Cash
+1656,2026-04-06,Dehiwala,Soap,Personal Care,3,140,0.0,Cash
+1657,2026-05-18,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+1658,2026-04-24,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.1,Card
+1659,2026-01-14,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Mobile Pay
+1660,2026-02-21,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+1661,2026-02-01,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Mobile Pay
+1662,2026-05-13,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.05,Cash
+1663,2026-01-07,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Card
+1664,2026-02-06,Dehiwala,Biscuits Pack,Snacks,2,180,0.05,Card
+1665,2026-04-18,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+1666,2026-05-06,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1667,2026-04-01,Dehiwala,Soap,Personal Care,4,140,0.05,Cash
+1668,2026-06-04,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Card
+1669,2026-06-15,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Cash
+1670,2026-01-24,Dehiwala,Chocolate Bar,Snacks,2,250,0.05,Mobile Pay
+1671,2026-06-21,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Cash
+1672,2026-04-21,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+1673,2026-04-25,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Cash
+1674,2026-01-18,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Card
+1675,2026-04-22,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+1676,2026-05-11,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1677,2026-04-15,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+1678,2026-01-16,Colombo 03,Shampoo,Personal Care,1,650,0.05,Card
+1679,2026-04-05,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+1680,2026-06-18,Wellawatte,Notebook,Stationery,1,220,0.0,Card
+1681,2026-05-11,Colombo 03,Shampoo,Personal Care,1,650,0.0,Mobile Pay
+1682,2026-01-25,Wellawatte,Notebook,Stationery,5,220,0.05,Cash
+1683,2026-06-22,Dehiwala,Shampoo,Personal Care,3,650,0.0,Cash
+1684,2026-06-22,Wellawatte,Milk Powder 400g,Groceries,3,950,0.05,Cash
+1685,2026-01-31,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Cash
+1686,2026-05-25,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Cash
+1687,2026-03-15,Dehiwala,Shampoo,Personal Care,4,650,0.1,
+1688,2026-04-17,Dehiwala,Soft Drink 1L,Beverages,3,320,0.05,Cash
+1689,2026-03-22,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1690,2026-05-21,Wellawatte,Soap,Personal Care,2,140,0.0,Card
+1691,2026-06-29,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+1692,2026-05-24,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Card
+1693,2026-06-17,Colombo 03,Bottled Water,Beverages,3,100,0.05,Mobile Pay
+1694,2026-06-20,Wellawatte,Rice 5kg,Groceries,1,1200,0.05,Cash
+1695,2026-01-17,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Card
+1696,2026-02-15,Wellawatte,Shampoo,Personal Care,4,650,0.0,Mobile Pay
+1697,2026-05-10,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Card
+1698,2026-04-17,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Card
+1699,2026-01-10,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+1700,2026-01-18,Wellawatte,Bottled Water,Beverages,4,100,0.0,Card
+1701,2026-04-04,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Card
+1702,2026-04-21,Wellawatte,Soap,Personal Care,2,140,0.0,Card
+1703,2026-01-31,Dehiwala,Soap,Personal Care,2,140,0.1,Card
+1704,2026-01-31,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Card
+1705,2026-01-24,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+1706,2026-04-12,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+1707,2026-01-02,Dehiwala,Bottled Water,Beverages,2,100,0.0,Cash
+1708,2026-04-14,Dehiwala,Chocolate Bar,Snacks,1,250,0.0,Cash
+1709,2026-03-27,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Cash
+1710,2026-03-25,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Cash
+1711,2026-05-03,Dehiwala,Notebook,Stationery,1,220,0.0,Card
+1712,2026-04-05,Wellawatte,Chocolate Bar,Snacks,5,250,0.05,Cash
+1713,2026-05-11,Dehiwala,Soap,Personal Care,3,140,0.0,Card
+1714,2026-05-18,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Card
+1715,2026-06-15,Wellawatte,Soap,Personal Care,4,140,0.0,Cash
+1716,2026-05-24,Colombo 03,Rice 5kg,Groceries,4,1200,0.05,Cash
+1717,2026-04-04,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+1718,2026-03-30,Wellawatte,Soap,Personal Care,1,140,0.05,Card
+1719,2026-02-12,Dehiwala,Notebook,Stationery,3,220,0.0,Cash
+1720,2026-04-18,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1721,2026-01-26,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+1722,2026-06-17,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Cash
+1723,2026-06-02,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Cash
+1724,2026-01-22,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+1725,2026-05-22,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+1726,2026-01-22,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1727,2026-05-10,Wellawatte,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+1728,2026-01-16,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+1729,2026-03-29,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Cash
+1730,2026-04-29,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Card
+1731,2026-05-12,Wellawatte,Biscuits Pack,Snacks,5,180,0.05,Mobile Pay
+1732,2026-03-17,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1733,2026-06-15,Dehiwala,Rice 5kg,Groceries,3,1200,0.05,Cash
+1734,2026-05-20,Wellawatte,Notebook,Stationery,2,220,0.0,Mobile Pay
+1735,2026-02-07,Wellawatte,Bottled Water,Beverages,2,100,0.0,Card
+1736,2026-05-01,Colombo 03,Soap,Personal Care,2,140,0.1,Mobile Pay
+1737,2026-05-12,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Cash
+1738,2026-03-02,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+1739,2026-05-13,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+1740,2026-06-11,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Card
+1741,2026-05-28,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+1742,2026-05-18,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Cash
+1743,2026-04-25,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+1744,2026-02-18,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+1745,2026-05-24,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+1746,2026-03-07,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Cash
+1747,2026-04-06,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+1748,2026-02-26,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1749,2026-02-26,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Cash
+1750,2026-01-29,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+1751,2026-06-23,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Mobile Pay
+1752,2026-01-27,Dehiwala,Bottled Water,Beverages,3,100,0.0,Cash
+1753,2026-01-16,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+1754,2026-06-18,Wellawatte,Soft Drink 1L,Beverages,2,320,0.05,Cash
+1755,2026-04-10,Colombo 03,Notebook,Stationery,3,220,0.0,Mobile Pay
+1756,2026-03-20,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Card
+1757,2026-05-13,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+1758,2026-03-10,Colombo 03,Shampoo,Personal Care,2,650,0.05,Cash
+1759,2026-01-24,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+1760,2026-05-12,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1761,2026-02-01,Dehiwala,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+1762,2026-04-10,Wellawatte,Notebook,Stationery,1,220,0.0,Card
+1763,2026-06-20,Colombo 03,Chocolate Bar,Snacks,5,250,0.05,Cash
+1764,2026-06-18,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Card
+1765,2026-03-06,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+1766,2026-05-21,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Cash
+1767,2026-04-21,Wellawatte,Bottled Water,Beverages,2,100,0.05,Cash
+1768,2026-03-28,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+1769,2026-01-26,Colombo 03,Bottled Water,Beverages,4,100,0.05,Card
+1770,2026-03-09,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+1771,2026-04-28,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Card
+1772,2026-06-27,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+1773,2026-01-01,Colombo 03,Bottled Water,Beverages,5,100,0.0,Card
+1774,2026-05-10,Colombo 03,Shampoo,Personal Care,1,650,0.1,Cash
+1775,2026-06-02,Dehiwala,Soap,Personal Care,1,140,0.0,Cash
+1776,2026-06-21,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+1777,2026-03-18,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Cash
+1778,2026-01-22,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1779,2026-02-18,Colombo 03,Soap,Personal Care,4,140,0.0,Cash
+1780,2026-06-03,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Card
+1781,2026-06-08,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1782,2026-04-25,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Card
+1783,2026-01-23, wellawatte ,Biscuits Pack,Snacks,5,180,0.0,Card
+1784,2026-01-22,Wellawatte,Bottled Water,Beverages,2,100,0.0,Card
+1785,2026-03-28,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+1786,2026-04-16,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Cash
+1787,2026-01-06,Wellawatte,Soap,Personal Care,3,140,0.0,Card
+1788,2026-05-04,Wellawatte,Bottled Water,Beverages,2,100,0.0,Card
+1789,2026-04-09,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Card
+1790,2026-01-03,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.05,Cash
+1791,2026-01-18,Wellawatte,Notebook,Stationery,2,220,0.0,Card
+1792,2026-03-23,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+1793,2026-05-11,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1794,2026-05-29,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1795,2026-03-19,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+1796,2026-02-23,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Card
+1797,2026-06-24,Wellawatte,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+1798,2026-03-24,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+1799,2026-02-26,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+1800,2026-03-21,Wellawatte,Bottled Water,Beverages,4,100,0.0,Card
+1801,2026-01-03,Wellawatte,Notebook,Stationery,4,220,0.0,Mobile Pay
+1802,2026-02-24,Colombo 03,Bottled Water,Beverages,3,100,0.0,Card
+1803,2026-04-03,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+1804,2026-06-15,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+1805,2026-05-13,Wellawatte,Biscuits Pack,Snacks,5,180,0.05,Card
+1806,2026-05-21,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Cash
+1807,2026-04-09,Colombo 03,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+1808,2026-01-20,Wellawatte,Biscuits Pack,Snacks,5,180,0.1,Mobile Pay
+1809,2026-03-12,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+1810,2026-06-29,Dehiwala,Soap,Personal Care,4,140,0.0,Cash
+1811,2026-01-08,Wellawatte,Notebook,Stationery,5,220,0.0,Card
+1812,2026-06-08,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Card
+1813,2026-05-04,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+1814,2026-02-21,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Cash
+1815,2026-05-21,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+1816,2026-05-31,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+1817,2026-01-08,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Mobile Pay
+1818,2026-01-20,Wellawatte,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+1819,2026-04-30,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+1820,2026-06-29,Dehiwala,Soap,Personal Care,2,140,0.1,Card
+1821,2026-01-05,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+1822,2026-04-30,Dehiwala,Rice 5kg,Groceries,1,1200,0.1,
+1823,2026-01-25,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+1824,2026-04-28,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Card
+1825,2026-04-23,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+1826,2026-01-17,Wellawatte,Notebook,Stationery,2,220,0.0,Mobile Pay
+1827,2026-05-03,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+1828,2026-06-11,Colombo 03,Milk Powder 400g,Groceries,5,950,0.05,Cash
+1829,2026-06-05,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Card
+1830,2026-01-06,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+1831,2026-02-14,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1832,2026-02-13,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+1833,2026-03-23,Colombo 03,Shampoo,Personal Care,2,650,0.0,Cash
+1834,2026-01-26,Colombo 03,Milk Powder 400g,Groceries,4,950,0.1,Cash
+1835,2026-06-03,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Cash
+1836,2026-05-20,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+1837,2026-05-26,Wellawatte,Soap,Personal Care,3,140,0.0,Mobile Pay
+1838,2026-02-05,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+1839,2026-01-03,Dehiwala,Soft Drink 1L,Beverages,1,320,0.1,Card
+1840,2026-06-13,Dehiwala,Rice 5kg,Groceries,3,1200,0.05,Mobile Pay
+1841,2026-02-22,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Card
+1842,2026-04-29,Wellawatte,Rice 5kg,Groceries,2,1200,0.1,Cash
+1843,2026-06-13,Wellawatte,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+1844,2026-01-07,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+1845,2026-01-01,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+1846,2026-01-01,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Card
+1847,2026-01-29,Dehiwala,Soap,Personal Care,3,140,0.0,Cash
+1848,2026-01-10,Wellawatte,Shampoo,Personal Care,5,650,0.0,Card
+1849,2026-05-28,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+1850,2026-04-20,Wellawatte,Rice 5kg,Groceries,3,1200,0.1,Card
+1851,2026-06-26,Wellawatte,Rice 5kg,Groceries,1,1200,0.1,Card
+1852,2026-05-25,Colombo 03,Soap,Personal Care,2,140,0.0,Mobile Pay
+1853,2026-06-23,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+1854,2026-02-12,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Cash
+1855,2026-02-21,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Mobile Pay
+1856,2026-06-02,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+1857,2026-02-14,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+1858,2026-01-11,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+1859,2026-05-01,Colombo 03,Notebook,Stationery,2,220,0.0,Card
+1860,2026-05-25,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Card
+1861,2026-06-24,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+1862,2026-06-17,Colombo 03,Rice 5kg,Groceries,4,1200,0.05,Mobile Pay
+1863,2026-01-22,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Cash
+1864,2026-05-19,Dehiwala,Soap,Personal Care,4,140,0.0,Cash
+1865,2026-06-02,Wellawatte,Bottled Water,Beverages,4,100,0.0,Card
+1866,2026-05-06,Wellawatte,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+1867,2026-05-28,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1868,2026-05-31,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Card
+1869,2026-03-22,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+1870,2026-01-08,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Cash
+1871,2026-03-24,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+1872,2026-02-06,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Cash
+1873,2026-01-21,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Cash
+1874,2026-01-23,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+1875,2026-05-06,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+1876,2026-04-01,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+1877,2026-04-08,Dehiwala,Soap,Personal Care,5,140,0.0,Card
+1878,2026-05-15,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Cash
+1879,2026-04-09,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Card
+1880,2026-04-24,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+1881,2026-01-16,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+1882,2026-06-03,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+1883,2026-03-22,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Cash
+1884,2026-01-28,Wellawatte,Rice 5kg,Groceries,1,1200,0.05,Mobile Pay
+1885,2026-05-27,Wellawatte,Rice 5kg,Groceries,2,1200,0.1,Mobile Pay
+1886,2026-05-13,Dehiwala,Bottled Water,Beverages,3,100,0.1,Mobile Pay
+1887,2026-01-10,Colombo 03,Notebook,Stationery,4,220,0.0,Cash
+1888,2026-02-04,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Cash
+1889,2026-01-03,Wellawatte,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+1890,2026-02-18,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Cash
+1891,2026-01-18,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Card
+1892,2026-05-08,Colombo 03,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+1893,2026-04-05,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+1894,2026-06-26,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Cash
+1895,2026-05-15,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Card
+1896,2026-04-21,Dehiwala,Notebook,Stationery,4,220,0.0,
+1897,2026-04-02,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.1,Cash
+1898,2026-01-10,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Card
+1899,2026-01-13,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Card
+1900,2026-04-21,Dehiwala,Soft Drink 1L,Beverages,4,320,0.1,Cash
+1901,2026-01-01,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,
+1902,2026-01-08,Wellawatte,Shampoo,Personal Care,2,650,0.0,Card
+1903,2026-02-09,Colombo 03,Bottled Water,Beverages,2,100,0.0,Card
+1904,2026-06-09,Colombo 03,Soap,Personal Care,4,140,0.0,Mobile Pay
+1905,2026-03-24,Colombo 03,Shampoo,Personal Care,4,650,0.0,Cash
+1906,2026-05-08,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.05,Mobile Pay
+1907,2026-03-16,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Card
+1908,2026-02-01,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.05,Card
+1909,2026-03-08,Wellawatte,Biscuits Pack,Snacks,4,180,0.1,
+1910,2026-01-17,Dehiwala,Soap,Personal Care,2,140,0.0,Cash
+1911,2026-05-19,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+1912,2026-02-03,Colombo 03,Notebook,Stationery,2,220,0.0,Cash
+1913,2026-03-09,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+1914,2026-06-26,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+1915,2026-04-17,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+1916,2026-03-24,Wellawatte,Rice 5kg,Groceries,2,1200,0.05,Mobile Pay
+1917,2026-04-08,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+1918,2026-05-22,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Mobile Pay
+1919,2026-02-15,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+1920,2026-04-25,Dehiwala,Soap,Personal Care,4,140,0.0,Card
+1921,2026-06-07,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Card
+1922,2026-04-14,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Mobile Pay
+1923,2026-03-22,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+1924,2026-01-27,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+1925,2026-02-14,Wellawatte,Soap,Personal Care,1,140,0.0,Mobile Pay
+1926,2026-06-20,Dehiwala,Bottled Water,Beverages,3,100,0.0,Cash
+1927,2026-04-08,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Card
+1928,2026-02-24,Wellawatte,Bottled Water,Beverages,2,100,0.05,Cash
+1929,2026-03-17,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Cash
+1930,2026-04-15,Colombo 03,Bottled Water,Beverages,2,100,0.1,
+1931,2026-04-07,Wellawatte,Shampoo,Personal Care,2,650,0.0,Card
+1932,2026-05-06,Colombo 03,Bottled Water,Beverages,1,100,0.0,Card
+1933,2026-02-16,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1934,2026-04-27,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Card
+1935,2026-03-21,Dehiwala,Bottled Water,Beverages,1,100,0.0,Mobile Pay
+1936,2026-06-19,Wellawatte,Notebook,Stationery,2,220,0.0,Cash
+1937,2026-01-29,Wellawatte,Soft Drink 1L,Beverages,3,320,0.05,Cash
+1938,2026-01-27,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+1939,2026-03-25,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Card
+1940,2026-04-02,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+1941,2026-05-05,Dehiwala,Notebook,Stationery,3,220,0.0,Card
+1942,2026-03-14,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+1943,2026-06-14,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+1944,2026-03-27,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Mobile Pay
+1945,2026-01-24,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Card
+1946,2026-01-22,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Cash
+1947,2026-06-25,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+1948,2026-01-25,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+1949,2026-06-20,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+1950,2026-02-20,Colombo 03,Soft Drink 1L,Beverages,3,320,0.05,Mobile Pay
+1951,2026-01-17,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1952,2026-02-24,Dehiwala,Bottled Water,Beverages,3,100,0.1,Cash
+1953,2026-04-21,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1954,2026-03-19,Colombo 03,Shampoo,Personal Care,3,650,0.0,Card
+1955,2026-05-22,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+1956,2026-04-20,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+1957,2026-03-14,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+1958,2026-04-25, wellawatte ,Rice 5kg,Groceries,5,1200,0.0,Cash
+1959,2026-06-24,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+1960,2026-03-16,Wellawatte,Chocolate Bar,Snacks,5,250,0.05,Mobile Pay
+1961,2026-01-28,Colombo 03,Soap,Personal Care,1,140,0.0,Cash
+1962,2026-03-15,Colombo 03,Bottled Water,Beverages,5,100,0.0,Card
+1963,2026-06-01,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+1964,2026-02-09,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Card
+1965,2026-06-20,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+1966,2026-04-16,Wellawatte,Bottled Water,Beverages,2,100,0.0,Card
+1967,2026-04-19,Wellawatte,Shampoo,Personal Care,4,650,0.0,Card
+1968,2026-02-27,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+1969,2026-06-15,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Cash
+1970,2026-01-07,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+1971,2026-02-23,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+1972,2026-03-17,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+1973,2026-03-27,Dehiwala,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+1974,2026-03-27,Wellawatte,Chocolate Bar,Snacks,4,250,0.1,Mobile Pay
+1975,2026-01-27,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+1976,2026-02-10,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+1977,2026-01-18,Colombo 03,Milk Powder 400g,Groceries,2,950,0.05,Card
+1978,2026-04-14,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Cash
+1979,2026-03-05,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1980,2026-04-12,Wellawatte,Notebook,Stationery,1,220,0.0,Mobile Pay
+1981,2026-04-17,Wellawatte,Chocolate Bar,Snacks,3,250,0.1,Cash
+1982,2026-05-07,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.1,Cash
+1983,2026-04-09,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Card
+1984,2026-04-27,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,
+1985,2026-04-16,Colombo 03,Shampoo,Personal Care,2,650,0.0,Cash
+1986,2026-04-28,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Card
+1987,2026-04-21,Dehiwala,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+1988,2026-02-26,Dehiwala,Shampoo,Personal Care,2,650,0.0,Cash
+1989,2026-02-14,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+1990,2026-05-22,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+1991,2026-03-03,Wellawatte,Notebook,Stationery,2,220,0.0,Cash
+1992,2026-04-09,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+1993,2026-02-05,Wellawatte,Rice 5kg,Groceries,5,1200,0.05,Cash
+1994,2026-03-19,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+1995,2026-04-06,Wellawatte,Soap,Personal Care,5,140,0.0,Mobile Pay
+1996,2026-04-23,Wellawatte,Chocolate Bar,Snacks,3,250,0.05,Cash
+1997,2026-04-05,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+1998,2026-03-06,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+1999,2026-06-23,Wellawatte,Shampoo,Personal Care,3,650,0.05,Mobile Pay
+2000,2026-04-03,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Card
+2001,2026-05-26,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Cash
+2002,2026-05-13,Colombo 03,Bottled Water,Beverages,2,100,0.05,Card
+2003,2026-04-11,Wellawatte,Notebook,Stationery,3,220,0.0,Card
+2004,2026-06-09,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+2005,2026-01-24,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.05,Cash
+2006,2026-06-15,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+2007,2026-06-03,Wellawatte,Notebook,Stationery,4,220,0.05,Card
+2008,2026-04-01,Dehiwala,Soap,Personal Care,1,140,0.0,Cash
+2009,2026-05-13,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Card
+2010,2026-04-04,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2011,2026-02-18,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+2012,2026-05-24, wellawatte ,Biscuits Pack,Snacks,3,180,0.1,Card
+2013,2026-02-14,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+2014,2026-02-26,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+2015,2026-04-04,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2016,2026-05-31,Wellawatte,Shampoo,Personal Care,4,650,0.1,Cash
+2017,2026-03-11,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Card
+2018,2026-03-30,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2019,2026-01-08,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2020,2026-01-21,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2021,2026-01-11,Wellawatte,Milk Powder 400g,Groceries,2,950,0.1,Mobile Pay
+2022,2026-01-13,Wellawatte,Soft Drink 1L,Beverages,2,320,0.1,Cash
+2023,2026-06-06,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+2024,2026-06-01,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2025,2026-05-28,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+2026,2026-01-11,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Cash
+2027,2026-01-14,Dehiwala,Soap,Personal Care,5,140,0.0,Cash
+2028,2026-02-20,Wellawatte,Soap,Personal Care,4,140,0.0,Cash
+2029,2026-04-12,Dehiwala,Shampoo,Personal Care,4,650,0.0,Cash
+2030,2026-03-02,Colombo 03,Soft Drink 1L,Beverages,1,320,0.05,
+2031,2026-03-29,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2032,2026-02-01,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Cash
+2033,2026-05-12,Colombo 03,Bottled Water,Beverages,5,100,0.0,Cash
+2034,2026-02-26,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Cash
+2035,2026-01-12,Dehiwala,Notebook,Stationery,4,220,0.0,Cash
+2036,2026-05-14,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Card
+2037,2026-06-12,Dehiwala,Shampoo,Personal Care,3,650,0.0,Mobile Pay
+2038,2026-01-03,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Card
+2039,2026-03-20,Colombo 03,Rice 5kg,Groceries,5,1200,0.05,Cash
+2040,2026-05-29,Colombo 03,Chocolate Bar,Snacks,3,250,0.1,Mobile Pay
+2041,2026-05-08,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+2042,2026-06-04,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,
+2043,2026-03-16,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+2044,2026-03-09,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+2045,2026-05-08,Wellawatte,Chocolate Bar,Snacks,3,250,0.1,Mobile Pay
+2046,2026-01-28,Colombo 03,Biscuits Pack,Snacks,5,180,0.1,Card
+2047,2026-02-13,Colombo 03,Notebook,Stationery,3,220,0.0,Card
+2048,2026-04-19,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Card
+2049,2026-05-01,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2050,2026-01-22,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2051,2026-04-02,Wellawatte,Soft Drink 1L,Beverages,2,320,0.1,Cash
+2052,2026-03-07,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+2053,2026-04-01,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2054,2026-06-22,Wellawatte,Notebook,Stationery,3,220,0.0,Cash
+2055,2026-01-14,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2056,2026-06-29,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+2057,2026-03-22,Wellawatte,Rice 5kg,Groceries,4,1200,0.05,Cash
+2058,2026-05-19,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+2059,2026-03-18,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+2060,2026-02-25,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Card
+2061,2026-05-19,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2062,2026-05-04,Colombo 03,Bottled Water,Beverages,1,100,0.0,Mobile Pay
+2063,2026-01-26,Dehiwala,Bottled Water,Beverages,5,100,0.0,Card
+2064,2026-05-07,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+2065,2026-05-16,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2066,2026-03-11,Dehiwala,Biscuits Pack,Snacks,1,180,0.05,Cash
+2067,2026-06-16,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+2068,2026-04-26,Dehiwala,Rice 5kg,Groceries,3,1200,0.1,Mobile Pay
+2069,2026-03-02,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Cash
+2070,2026-01-02,Wellawatte,Notebook,Stationery,4,220,0.0,Card
+2071,2026-05-02,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Card
+2072,2026-02-07,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2073,2026-05-17,Wellawatte,Bottled Water,Beverages,2,100,0.0,Card
+2074,2026-04-05,Dehiwala,Shampoo,Personal Care,5,650,0.0,Cash
+2075,2026-03-26,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2076,2026-01-30,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+2077,2026-05-09,Colombo 03,Bottled Water,Beverages,3,100,0.0,Cash
+2078,2026-01-30,Wellawatte,Soap,Personal Care,5,140,0.1,Card
+2079,2026-03-17,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Card
+2080,2026-05-31,Colombo 03,Soap,Personal Care,4,140,0.1,Mobile Pay
+2081,2026-06-15,Colombo 03,Rice 5kg,Groceries,1,1200,0.05,Cash
+2082,2026-06-28,Wellawatte,Shampoo,Personal Care,2,650,0.05,Cash
+2083,2026-06-22,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+2084,2026-04-11,Dehiwala,Milk Powder 400g,Groceries,1,950,0.0,Card
+2085,2026-02-06,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Cash
+2086,2026-06-01,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Card
+2087,2026-05-25,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+2088,2026-06-28,Dehiwala,Milk Powder 400g,Groceries,2,950,0.0,Cash
+2089,2026-04-28,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+2090,2026-01-26,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2091,2026-04-01,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+2092,2026-03-22,Wellawatte,Soap,Personal Care,5,140,0.0,Card
+2093,2026-06-01,Wellawatte,Soft Drink 1L,Beverages,3,320,0.05,Cash
+2094,2026-03-12,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Card
+2095,2026-03-01,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+2096,2026-01-15,Colombo 03,Soap,Personal Care,5,140,0.0,Card
+2097,2026-05-31,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+2098,2026-05-16,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Cash
+2099,2026-01-08,Wellawatte,Notebook,Stationery,4,220,0.0,Card
+2100,2026-03-20,Wellawatte,Notebook,Stationery,-1,220,0.0,Cash
+2101,2026-03-28,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Cash
+2102,2026-03-26,Dehiwala,Bottled Water,Beverages,2,100,0.0,Cash
+2103,2026-06-15,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Cash
+2104,2026-01-28,Dehiwala,Bottled Water,Beverages,3,100,0.0,Card
+2105,2026-02-25,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Cash
+2106,2026-02-02,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Card
+2107,2026-02-13,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Mobile Pay
+2108,2026-06-13,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+2109,2026-06-19,Dehiwala,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+2110,2026-01-09,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+2111,2026-04-24,Wellawatte,Soap,Personal Care,3,140,0.1,Cash
+2112,2026-02-11,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+2113,2026-02-04,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Cash
+2114,2026-02-22,Dehiwala,Bottled Water,Beverages,3,100,0.0,Cash
+2115,2026-02-04,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.05,Cash
+2116,2026-03-30,Wellawatte,Chocolate Bar,Snacks,3,250,0.05,Mobile Pay
+2117,2026-06-29,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Card
+2118,2026-04-16,Colombo 03,Soap,Personal Care,4,140,0.0,Mobile Pay
+2119,2026-05-11,Colombo 03,Shampoo,Personal Care,3,650,0.0,Card
+2120,2026-03-30,Wellawatte,Soap,Personal Care,1,140,0.0,Card
+2121,2026-01-03,Wellawatte,Soap,Personal Care,3,140,0.0,Cash
+2122,2026-01-16,Wellawatte,Notebook,Stationery,1,220,0.0,Card
+2123,2026-02-18,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.1,Cash
+2124,2026-02-13,Wellawatte,Soap,Personal Care,1,140,0.05,Mobile Pay
+2125,2026-06-01,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+2126,2026-06-01,Wellawatte,Biscuits Pack,Snacks,2,180,0.1,Cash
+2127,2026-06-03,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Card
+2128,2026-04-25,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Card
+2129,2026-04-11,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.05,Card
+2130,2026-04-27,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+2131,2026-03-15,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Card
+2132,2026-05-01,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+2133,2026-05-23,Colombo 03,Soap,Personal Care,5,140,0.0,Cash
+2134,2026-05-18,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Card
+2135,2026-04-21,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+2136,2026-01-11,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2137,2026-05-11,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+2138,2026-03-07,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2139,2026-05-14,Wellawatte,Shampoo,Personal Care,2,650,0.0,
+2140,2026-04-08,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+2141,2026-06-08,Wellawatte,Bottled Water,Beverages,2,100,0.0,Card
+2142,2026-03-02,Dehiwala,Bottled Water,Beverages,2,100,0.0,Cash
+2143,2026-06-17,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2144,2026-06-02,Wellawatte,Soap,Personal Care,2,140,0.0,Card
+2145,2026-03-01,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.05,Cash
+2146,2026-03-28,Dehiwala,Soap,Personal Care,3,140,0.0,Cash
+2147,2026-04-06,Wellawatte,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+2148,2026-05-19,Wellawatte,Shampoo,Personal Care,3,650,0.0,Cash
+2149,2026-05-05,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+2150,2026-06-03,Colombo 03,Shampoo,Personal Care,5,650,0.0,Cash
+2151,2026-03-08,Colombo 03,Notebook,Stationery,4,220,0.0,Card
+2152,2026-04-01,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Card
+2153,2026-03-19,Wellawatte,Shampoo,Personal Care,2,650,0.1,Cash
+2154,2026-06-13,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+2155,2026-02-24,Wellawatte,Chocolate Bar,Snacks,3,250,0.05,Mobile Pay
+2156,2026-04-16,Wellawatte,Soap,Personal Care,1,140,0.0,Mobile Pay
+2157,2026-01-22,Colombo 03,Biscuits Pack,Snacks,1,180,0.05,Cash
+2158,2026-06-03,Dehiwala,Soft Drink 1L,Beverages,2,320,0.1,Cash
+2159,2026-03-11,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Mobile Pay
+2160,2026-03-03,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2161,2026-04-15,Wellawatte,Shampoo,Personal Care,5,650,0.0,Cash
+2162,2026-03-31,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Cash
+2163,2026-06-02,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+2164,2026-04-06,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2165,2026-04-04,Wellawatte,Chocolate Bar,Snacks,3,250,0.1,Cash
+2166,2026-01-19,Dehiwala,Shampoo,Personal Care,3,650,0.0,Card
+2167,2026-01-04,Dehiwala,Soap,Personal Care,2,140,0.0,Cash
+2168,2026-03-13,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Cash
+2169,2026-06-29,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2170,2026-06-15,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Cash
+2171,2026-04-24,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+2172,2026-04-24,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+2173,2026-03-12,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+2174,2026-02-01,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Cash
+2175,2026-01-02,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2176,2026-03-02,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+2177,2026-02-26,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Card
+2178,2026-02-04,Colombo 03,Shampoo,Personal Care,5,650,0.1,Cash
+2179,2026-02-16,Wellawatte,Bottled Water,Beverages,5,100,0.1,Cash
+2180,2026-01-05,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2181,2026-04-20,Dehiwala,Shampoo,Personal Care,5,650,0.0,Cash
+2182,2026-06-16,Colombo 03,Soap,Personal Care,3,140,0.0,Mobile Pay
+2183,2026-05-05,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2184,2026-03-22,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2185,2026-03-17,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+2186,2026-02-25,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+2187,2026-01-26,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2188,2026-04-18,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+2189,2026-04-12,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+2190,2026-01-02,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Card
+2191,2026-03-16,Dehiwala,Notebook,Stationery,1,220,0.0,Cash
+2192,2026-02-20,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+2193,2026-01-31,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+2194,2026-05-07,Colombo 03,Notebook,Stationery,4,220,0.0,Cash
+2195,2026-04-05,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+2196,2026-04-25,Dehiwala,Milk Powder 400g,Groceries,4,950,0.1,Card
+2197,2026-05-09,Wellawatte,Shampoo,Personal Care,4,650,0.0,Mobile Pay
+2198,2026-06-26,Colombo 03,Rice 5kg,Groceries,5,1200,0.05,Mobile Pay
+2199,2026-05-25,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+2200,2026-04-22,Dehiwala,Soap,Personal Care,5,140,0.0,Cash
+2201,2026-06-08,Colombo 03,Bottled Water,Beverages,2,100,0.0,Mobile Pay
+2202,2026-03-27,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Cash
+2203,2026-06-27,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+2204,2026-05-18,Colombo 03,Shampoo,Personal Care,2,650,0.1,Cash
+2205,2026-04-28,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+2206,2026-06-12,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+2207,2026-04-03,Colombo 03,Soap,Personal Care,5,140,0.0,Cash
+2208,2026-05-10,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Mobile Pay
+2209,2026-02-21,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Card
+2210,2026-06-23,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+2211,2026-04-23,Wellawatte,Notebook,Stationery,2,220,0.0,Card
+2212,2026-05-21, wellawatte ,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2213,2026-03-24,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+2214,2026-06-06,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2215,2026-01-14,Colombo 03,Soap,Personal Care,5,140,0.05,Mobile Pay
+2216,2026-01-21,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2217,2026-04-02,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+2218,2026-05-12,Wellawatte,Notebook,Stationery,3,220,0.0,Card
+2219,2026-05-26,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+2220,2026-03-21,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Card
+2221,2026-04-27,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Card
+2222,2026-04-10,Colombo 03,Shampoo,Personal Care,1,650,0.0,Card
+2223,2026-06-23,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Card
+2224,2026-04-28,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Cash
+2225,2026-03-17,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Card
+2226,2026-06-24,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+2227,2026-01-20,Colombo 03,Shampoo,Personal Care,2,650,0.0,Card
+2228,2026-06-27,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Card
+2229,2026-01-28,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+2230,2026-02-21,Wellawatte,Soap,Personal Care,1,140,0.1,Card
+2231,2026-05-28,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Cash
+2232,2026-05-13,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+2233,2026-06-24,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Card
+2234,2026-05-15,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+2235,2026-04-25,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+2236,2026-03-04,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Cash
+2237,2026-01-01,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Cash
+2238,2026-01-23,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Card
+2239,2026-02-23,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+2240,2026-01-08,Wellawatte,Soft Drink 1L,Beverages,3,320,0.05,Cash
+2241,2026-04-02,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+2242,2026-05-20,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+2243,2026-06-23,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+2244,2026-03-30,Wellawatte,Bottled Water,Beverages,2,100,0.05,Cash
+2245,2026-06-07,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+2246,2026-06-27,Dehiwala,Shampoo,Personal Care,3,650,0.1,Mobile Pay
+2247,2026-06-04,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.05,Mobile Pay
+2248,2026-03-25,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Cash
+2249,2026-02-28,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+2250,2026-06-26,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Cash
+2251,2026-02-13,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+2252,2026-03-16,Dehiwala,Bottled Water,Beverages,1,100,0.0,Cash
+2253,2026-01-14,Dehiwala,Shampoo,Personal Care,4,650,0.05,Cash
+2254,2026-05-23,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Cash
+2255,2026-04-27,Colombo 03,Soap,Personal Care,1,140,0.0,Card
+2256,2026-01-16,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+2257,2026-02-09,Dehiwala,Soap,Personal Care,4,140,0.0,Cash
+2258,2026-04-10,Wellawatte,Bottled Water,Beverages,5,100,0.05,Card
+2259,2026-04-08,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+2260,2026-05-25,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+2261,2026-02-17,Dehiwala,Soft Drink 1L,Beverages,1,320,0.05,Cash
+2262,2026-06-16,Dehiwala,Soap,Personal Care,2,140,0.05,Cash
+2263,2026-03-22,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+2264,2026-05-29,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+2265,2026-02-12,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+2266,2026-01-07,Wellawatte,Notebook,Stationery,2,220,0.0,Card
+2267,2026-01-10,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Card
+2268,2026-03-09,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+2269,2026-06-21,Dehiwala,Shampoo,Personal Care,2,650,0.05,Cash
+2270,2026-01-09,Wellawatte,Notebook,Stationery,5,220,0.0,Card
+2271,2026-03-08,Colombo 03,Milk Powder 400g,Groceries,5,950,0.05,Cash
+2272,2026-01-20,Dehiwala,Shampoo,Personal Care,3,650,0.05,Card
+2273,2026-06-17,Colombo 03,Soap,Personal Care,3,140,0.0,Mobile Pay
+2274,2026-05-02,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+2275,2026-05-18,Wellawatte,Bottled Water,Beverages,2,100,0.0,Card
+2276,2026-05-09,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+2277,2026-04-29,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Card
+2278,2026-05-20,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Mobile Pay
+2279,2026-01-02,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2280,2026-06-05,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Card
+2281,2026-05-14,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+2282,2026-05-14,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+2283,2026-03-12,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+2284,2026-05-25,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+2285,2026-03-10,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.1,Mobile Pay
+2286,2026-01-09,Wellawatte,Bottled Water,Beverages,2,100,0.05,Card
+2287,2026-06-13,Dehiwala,Bottled Water,Beverages,4,100,0.0,
+2288,2026-02-12,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+2289,2026-01-19,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+2290,2026-04-22,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2291,2026-02-12, wellawatte ,Shampoo,Personal Care,2,650,0.0,Card
+2292,2026-06-04,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Card
+2293,2026-03-21,Dehiwala,Bottled Water,Beverages,1,100,0.05,Card
+2294,2026-01-01,Wellawatte,Notebook,Stationery,5,220,0.0,Cash
+2295,2026-06-21,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+2296,2026-04-03,Colombo 03,Soft Drink 1L,Beverages,3,320,0.1,Cash
+2297,2026-02-17,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2298,2026-05-02,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+2299,2026-04-06,Colombo 03,Bottled Water,Beverages,4,100,0.05,Card
+2300,2026-01-06,Dehiwala,Bottled Water,Beverages,2,100,0.0,Card
+2301,2026-05-17,Wellawatte,Notebook,Stationery,1,220,0.0,Card
+2302,2026-03-14,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+2303,2026-05-06,Colombo 03,Rice 5kg,Groceries,1,1200,0.05,
+2304,2026-06-11, wellawatte ,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+2305,2026-04-20,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Card
+2306,2026-05-01,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2307,2026-02-15,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Mobile Pay
+2308,2026-02-12,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+2309,2026-03-16,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2310,2026-06-03,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2311,2026-04-05,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Card
+2312,2026-03-04,Colombo 03,Soap,Personal Care,1,140,0.0,Card
+2313,2026-05-21,Colombo 03,Bottled Water,Beverages,3,100,0.0,Cash
+2314,2026-06-03,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Card
+2315,2026-06-12,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Cash
+2316,2026-02-23,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,
+2317,2026-05-08,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.05,Cash
+2318,2026-04-17,Colombo 03,Soft Drink 1L,Beverages,3,320,0.1,Cash
+2319,2026-03-22,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Card
+2320,2026-03-13,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+2321,2026-01-21,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+2322,2026-02-19,Colombo 03,Bottled Water,Beverages,5,100,0.0,Cash
+2323,2026-04-09,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Card
+2324,2026-06-09,Colombo 03,Notebook,Stationery,5,220,0.1,
+2325,2026-06-05,Wellawatte,Notebook,Stationery,3,220,0.0,Card
+2326,2026-02-03,Wellawatte,Bottled Water,Beverages,1,100,0.0,Card
+2327,2026-05-03,Wellawatte,Chocolate Bar,Snacks,5,250,0.1,Mobile Pay
+2328,2026-01-16,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2329,2026-05-02,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+2330,2026-03-03,Dehiwala,Bottled Water,Beverages,4,100,0.0,Card
+2331,2026-03-22,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2332,2026-05-10,Dehiwala,Chocolate Bar,Snacks,4,250,0.05,Cash
+2333,2026-03-18,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+2334,2026-05-26,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+2335,2026-04-07,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+2336,2026-06-29,Dehiwala,Soft Drink 1L,Beverages,4,320,0.05,Cash
+2337,2026-04-25,Colombo 03,Soft Drink 1L,Beverages,2,320,0.0,Cash
+2338,2026-02-23,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Mobile Pay
+2339,2026-05-20,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+2340,2026-03-15,Colombo 03,Rice 5kg,Groceries,2,1200,0.05,Cash
+2341,2026-04-07,Dehiwala,Shampoo,Personal Care,4,650,0.0,Cash
+2342,2026-01-25,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Cash
+2343,2026-01-22,Wellawatte,Biscuits Pack,Snacks,5,180,0.05,Cash
+2344,2026-04-14,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2345,2026-02-03,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2346,2026-06-29,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+2347,2026-06-04,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+2348,2026-05-07,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Card
+2349,2026-05-13,Wellawatte,Bottled Water,Beverages,4,100,0.0,Card
+2350,2026-04-18,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Card
+2351,2026-01-11,Wellawatte,Biscuits Pack,Snacks,-1,180,0.0,Card
+2352,2026-03-12,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+2353,2026-03-31,Colombo 03,Shampoo,Personal Care,2,650,0.1,Card
+2354,2026-06-14,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Card
+2355,2026-02-09,Colombo 03,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+2356,2026-03-31,Colombo 03,Soap,Personal Care,1,140,0.0,Card
+2357,2026-03-03,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+2358,2026-01-25,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+2359,2026-01-19,Colombo 03,Bottled Water,Beverages,5,100,0.0,Cash
+2360,2026-03-07,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+2361,2026-01-15,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+2362,2026-01-13,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+2363,2026-03-05,Wellawatte,Biscuits Pack,Snacks,3,180,0.05,Cash
+2364,2026-02-06,Colombo 03,Rice 5kg,Groceries,2,1200,0.05,Mobile Pay
+2365,2026-04-10,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+2366,2026-01-04,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2367,2026-02-24,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Cash
+2368,2026-03-23,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2369,2026-06-23,Colombo 03,Soap,Personal Care,2,140,0.05,Card
+2370,2026-04-25,Dehiwala,Rice 5kg,Groceries,1,1200,0.1,Card
+2371,2026-06-08,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2372,2026-03-03,Wellawatte,Chocolate Bar,Snacks,5,250,0.05,Card
+2373,2026-03-22,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+2374,2026-03-17,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.05,Card
+2375,2026-06-09,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+2376,2026-06-22,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+2377,2026-06-23,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2378,2026-05-16,Wellawatte,Biscuits Pack,Snacks,5,180,0.1,Card
+2379,2026-04-01,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Card
+2380,2026-04-08,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Mobile Pay
+2381,2026-06-26,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Cash
+2382,2026-02-21,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+2383,2026-03-04,Wellawatte,Soft Drink 1L,Beverages,2,320,0.1,Cash
+2384,2026-06-11,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Cash
+2385,2026-03-11,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Card
+2386,2026-02-12,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+2387,2026-04-11,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Cash
+2388,2026-02-28,Colombo 03,Notebook,Stationery,4,220,0.0,Mobile Pay
+2389,2026-06-10,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+2390,2026-06-13,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+2391,2026-02-25,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Card
+2392,2026-04-06,Dehiwala,Notebook,Stationery,5,220,0.0,Mobile Pay
+2393,2026-06-27,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Card
+2394,2026-05-14,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2395,2026-02-08,Colombo 03,Notebook,Stationery,2,220,0.05,Cash
+2396,2026-04-17,Wellawatte,Rice 5kg,Groceries,2,1200,0.05,Mobile Pay
+2397,2026-04-22,Wellawatte,Notebook,Stationery,4,220,0.0,Cash
+2398,2026-04-28,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2399,2026-01-05,Dehiwala,Soft Drink 1L,Beverages,2,320,0.1,Card
+2400,2026-02-23,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+2401,2026-06-03,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Cash
+2402,2026-02-13,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+2403,2026-02-23,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Cash
+2404,2026-02-28,Colombo 03,Notebook,Stationery,1,220,0.0,Card
+2405,2026-02-01,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+2406,2026-01-28,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2407,2026-03-04,Dehiwala,Notebook,Stationery,2,220,0.1,Cash
+2408,2026-06-07,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Card
+2409,2026-01-01,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+2410,2026-02-20,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2411,2026-01-11,Colombo 03,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+2412,2026-04-12,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2413,2026-02-15,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Card
+2414,2026-05-23,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+2415,2026-04-16,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Cash
+2416,2026-05-22,Dehiwala,Milk Powder 400g,Groceries,5,950,0.05,Cash
+2417,2026-04-25,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Mobile Pay
+2418,2026-03-20,Wellawatte,Soap,Personal Care,1,140,0.05,Cash
+2419,2026-06-04,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+2420,2026-03-27,Colombo 03,Bottled Water,Beverages,1,100,0.0,Card
+2421,2026-06-20,Wellawatte,Notebook,Stationery,5,220,0.0,Cash
+2422,2026-06-29,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Card
+2423,2026-04-17,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+2424,2026-05-02,Wellawatte,Bottled Water,Beverages,-1,100,0.0,Card
+2425,2026-02-16,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Cash
+2426,2026-05-27,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2427,2026-05-01,Wellawatte,Bottled Water,Beverages,4,100,0.1,Mobile Pay
+2428,2026-06-12,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2429,2026-02-18,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+2430,2026-05-22,Colombo 03,Bottled Water,Beverages,3,100,0.1,Mobile Pay
+2431,2026-03-26,Wellawatte,Soft Drink 1L,Beverages,3,320,0.05,Mobile Pay
+2432,2026-02-03,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2433,2026-01-31,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Cash
+2434,2026-04-12,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+2435,2026-02-27,Wellawatte,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+2436,2026-01-19,Dehiwala,Chocolate Bar,Snacks,1,250,0.0,Cash
+2437,2026-03-18,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+2438,2026-04-28,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Cash
+2439,2026-02-27,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+2440,2026-06-21,Wellawatte,Rice 5kg,Groceries,1,1200,0.05,
+2441,2026-05-21,Wellawatte,Notebook,Stationery,3,220,0.05,Card
+2442,2026-04-03,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.05,Cash
+2443,2026-06-18,Dehiwala,Shampoo,Personal Care,2,650,0.0,Cash
+2444,2026-03-19,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+2445,2026-01-26,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+2446,2026-01-07,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+2447,2026-06-18,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+2448,2026-06-22,Wellawatte,Shampoo,Personal Care,1,650,0.0,Cash
+2449,2026-05-14,Wellawatte,Notebook,Stationery,3,220,0.0,Mobile Pay
+2450,2026-01-19,Wellawatte,Soap,Personal Care,3,140,0.0,Cash
+2451,2026-02-22,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Cash
+2452,2026-01-08,Dehiwala,Bottled Water,Beverages,3,100,0.0,Card
+2453,2026-01-10,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Cash
+2454,2026-02-14,Wellawatte,Soap,Personal Care,1,140,0.0,Card
+2455,2026-04-13,Wellawatte,Chocolate Bar,Snacks,1,250,0.1,Cash
+2456,2026-01-12,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Card
+2457,2026-06-27,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Cash
+2458,2026-03-23,Wellawatte,Rice 5kg,Groceries,1,1200,0.05,Card
+2459,2026-02-17,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+2460,2026-04-03,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+2461,2026-05-23,Dehiwala,Shampoo,Personal Care,5,650,0.0,Cash
+2462,2026-02-26,Colombo 03,Notebook,Stationery,5,220,0.0,Cash
+2463,2026-01-09,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Card
+2464,2026-01-10,Colombo 03,Soft Drink 1L,Beverages,5,320,0.05,Cash
+2465,2026-06-03,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.1,Card
+2466,2026-01-21,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,
+2467,2026-04-25,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+2468,2026-03-11,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+2469,2026-05-20,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2470,2026-01-11,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+2471,2026-06-11,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+2472,2026-05-06,Colombo 03,Soft Drink 1L,Beverages,4,320,0.05,Card
+2473,2026-03-22,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Cash
+2474,2026-02-07,Dehiwala,Soap,Personal Care,1,140,0.0,Cash
+2475,2026-06-25,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Cash
+2476,2026-02-24,Wellawatte,Shampoo,Personal Care,1,650,0.0,Card
+2477,2026-03-30,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2478,2026-03-12,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+2479,2026-02-11,Wellawatte,Bottled Water,Beverages,4,100,0.0,Card
+2480,2026-03-16,Dehiwala,Soap,Personal Care,3,140,0.05,Mobile Pay
+2481,2026-01-28,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Cash
+2482,2026-01-01,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.05,Cash
+2483,2026-02-22,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Cash
+2484,2026-01-21,Colombo 03,Soft Drink 1L,Beverages,2,320,0.0,Cash
+2485,2026-03-16,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+2486,2026-06-05,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+2487,2026-01-30,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+2488,2026-01-01,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Cash
+2489,2026-01-20,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Card
+2490,2026-04-02,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+2491,2026-02-19,Wellawatte,Shampoo,Personal Care,5,650,0.1,Cash
+2492,2026-03-30,Colombo 03,Shampoo,Personal Care,4,650,0.1,Card
+2493,2026-01-06,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+2494,2026-03-01,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2495,2026-03-15,Dehiwala,Soft Drink 1L,Beverages,3,320,0.05,Card
+2496,2026-03-19,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Cash
+2497,2026-04-10,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2498,2026-05-21,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+2499,2026-03-26,Colombo 03,Notebook,Stationery,4,220,0.0,Cash
+2500,2026-06-01,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Card
+2501,2026-04-06,Wellawatte,Shampoo,Personal Care,1,650,0.0,Mobile Pay
+2502,2026-02-16,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2503,2026-02-11,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+2504,2026-02-28,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+2505,2026-04-18,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Cash
+2506,2026-02-13,Dehiwala,Bottled Water,Beverages,2,100,0.0,Card
+2507,2026-06-14,Colombo 03,Soft Drink 1L,Beverages,1,320,0.1,Cash
+2508,2026-03-28,Wellawatte,Rice 5kg,Groceries,5,1200,0.05,Card
+2509,2026-06-05,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Cash
+2510,2026-05-03,Dehiwala,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+2511,2026-03-02,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2512,2026-02-11,Dehiwala,Soap,Personal Care,5,140,0.0,Cash
+2513,2026-05-14,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+2514,2026-03-01,Wellawatte,Bottled Water,Beverages,4,100,0.0,Card
+2515,2026-02-14,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2516,2026-06-17,Wellawatte,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+2517,2026-03-28,Wellawatte,Notebook,Stationery,5,220,0.05,Cash
+2518,2026-01-09,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Cash
+2519,2026-03-31,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+2520,2026-03-24,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+2521,2026-06-05,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Card
+2522,2026-05-09,Colombo 03,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+2523,2026-02-04,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Card
+2524,2026-01-28, wellawatte ,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2525,2026-04-19,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+2526,2026-01-09,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2527,2026-02-27,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+2528,2026-01-25,Colombo 03,Soap,Personal Care,5,140,0.0,Cash
+2529,2026-01-04,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Card
+2530,2026-06-15,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Card
+2531,2026-01-17,Colombo 03,Shampoo,Personal Care,2,650,0.0,Card
+2532,2026-01-02,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+2533,2026-06-17,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2534,2026-02-03,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+2535,2026-05-27,Wellawatte,Notebook,Stationery,5,220,0.0,Card
+2536,2026-01-06,Wellawatte,Bottled Water,Beverages,5,100,0.1,Cash
+2537,2026-01-28,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Card
+2538,2026-01-20,Dehiwala,Rice 5kg,Groceries,5,1200,0.05,Mobile Pay
+2539,2026-05-08,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2540,2026-04-22,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+2541,2026-03-27,Dehiwala,Biscuits Pack,Snacks,3,180,0.1,Cash
+2542,2026-02-13,Colombo 03,Soap,Personal Care,5,140,0.0,Mobile Pay
+2543,2026-01-16,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+2544,2026-04-13,Dehiwala,Chocolate Bar,Snacks,5,250,0.1,Cash
+2545,2026-02-11,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+2546,2026-04-17,Dehiwala,Notebook,Stationery,5,220,0.0,Mobile Pay
+2547,2026-05-04,Colombo 03,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+2548,2026-06-02,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2549,2026-03-30,Colombo 03,Soap,Personal Care,3,140,0.0,Cash
+2550,2026-01-01, wellawatte ,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2551,2026-02-20,Dehiwala,Soap,Personal Care,5,140,0.05,Cash
+2552,2026-06-03,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+2553,2026-04-06,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2554,2026-04-22,Wellawatte,Shampoo,Personal Care,3,650,0.0,Mobile Pay
+2555,2026-03-24,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+2556,2026-01-30,Dehiwala,Chocolate Bar,Snacks,4,250,0.05,Cash
+2557,2026-06-11,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Card
+2558,2026-05-20,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Mobile Pay
+2559,2026-06-29,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.05,Mobile Pay
+2560,2026-06-03,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.05,Card
+2561,2026-02-22,Wellawatte,Soft Drink 1L,Beverages,4,320,0.05,Cash
+2562,2026-02-15,Colombo 03,Chocolate Bar,Snacks,5,250,0.0,Cash
+2563,2026-02-14,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+2564,2026-06-15,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+2565,2026-04-11,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Card
+2566,2026-03-23,Wellawatte,Chocolate Bar,Snacks,5,250,0.05,Card
+2567,2026-06-24,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+2568,2026-04-19,Dehiwala,Milk Powder 400g,Groceries,2,950,0.0,Cash
+2569,2026-06-13, wellawatte ,Bottled Water,Beverages,5,100,0.05,Cash
+2570,2026-06-27,Dehiwala,Chocolate Bar,Snacks,1,250,0.1,Mobile Pay
+2571,2026-01-15,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+2572,2026-03-07,Colombo 03,Notebook,Stationery,1,220,0.1,Cash
+2573,2026-05-13,Wellawatte,Shampoo,Personal Care,1,650,0.0,Mobile Pay
+2574,2026-05-27,Wellawatte,Bottled Water,Beverages,4,100,0.0,Card
+2575,2026-01-27,Dehiwala,Soap,Personal Care,4,140,0.0,Card
+2576,2026-02-27,Colombo 03,Soap,Personal Care,3,140,0.1,Mobile Pay
+2577,2026-04-09,Dehiwala,Biscuits Pack,Snacks,5,180,0.05,Cash
+2578,2026-05-24,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Mobile Pay
+2579,2026-01-21,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+2580,2026-04-19,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2581,2026-02-23,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2582,2026-02-08,Wellawatte,Rice 5kg,Groceries,2,1200,0.05,Cash
+2583,2026-04-03,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Card
+2584,2026-03-16,Colombo 03,Shampoo,Personal Care,3,650,0.0,Card
+2585,2026-04-25,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+2586,2026-02-27,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Mobile Pay
+2587,2026-05-29,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2588,2026-01-15,Dehiwala,Chocolate Bar,Snacks,4,250,0.1,Card
+2589,2026-06-05,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Card
+2590,2026-01-06,Colombo 03,Soap,Personal Care,4,140,0.0,Card
+2591,2026-05-13,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+2592,2026-03-04,Dehiwala,Soap,Personal Care,3,140,0.05,Card
+2593,2026-03-11,Colombo 03,Soap,Personal Care,2,140,0.05,Card
+2594,2026-01-04,Wellawatte,Notebook,Stationery,5,220,0.05,Cash
+2595,2026-05-07,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Card
+2596,2026-01-30,Colombo 03,Rice 5kg,Groceries,2,1200,0.05,Cash
+2597,2026-04-29,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+2598,2026-05-11,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2599,2026-06-02,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+2600,2026-05-08,Dehiwala,Milk Powder 400g,Groceries,1,950,0.0,Card
+2601,2026-02-24,Colombo 03,Notebook,Stationery,4,220,0.1,Card
+2602,2026-05-13,Dehiwala,Milk Powder 400g,Groceries,3,950,0.1,Cash
+2603,2026-05-29,Dehiwala,Notebook,Stationery,1,220,0.0,Cash
+2604,2026-02-27,Dehiwala,Bottled Water,Beverages,4,100,0.0,Cash
+2605,2026-01-23,Wellawatte,Soft Drink 1L,Beverages,4,320,0.05,Cash
+2606,2026-06-10,Wellawatte,Bottled Water,Beverages,4,100,0.1,Card
+2607,2026-01-27,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+2608,2026-04-17,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Mobile Pay
+2609,2026-02-12,Dehiwala,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2610,2026-01-23,Dehiwala,Soap,Personal Care,1,140,0.05,Cash
+2611,2026-05-20,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2612,2026-01-26,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2613,2026-05-01,Dehiwala,Bottled Water,Beverages,1,100,0.0,Card
+2614,2026-05-05,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Card
+2615,2026-01-11,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+2616,2026-02-01,Wellawatte,Soft Drink 1L,Beverages,2,320,0.05,Cash
+2617,2026-05-23,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Cash
+2618,2026-04-02,Colombo 03,Bottled Water,Beverages,1,100,0.0,Mobile Pay
+2619,2026-01-22,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+2620,2026-06-28,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.05,Card
+2621,2026-02-17,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Card
+2622,2026-01-01,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Card
+2623,2026-06-16,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Card
+2624,2026-01-03,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Mobile Pay
+2625,2026-04-10,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Cash
+2626,2026-06-28,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Card
+2627,2026-04-15,Wellawatte,Soft Drink 1L,Beverages,2,320,0.1,Card
+2628,2026-04-16,Wellawatte,Milk Powder 400g,Groceries,4,950,0.05,Cash
+2629,2026-03-11,Dehiwala,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+2630,2026-01-23,Colombo 03,Notebook,Stationery,2,220,0.05,Cash
+2631,2026-04-14,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+2632,2026-06-11,Wellawatte,Soap,Personal Care,2,140,0.0,Mobile Pay
+2633,2026-01-17,Dehiwala,Rice 5kg,Groceries,3,1200,0.05,Mobile Pay
+2634,2026-06-08,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Cash
+2635,2026-03-16,Colombo 03,Bottled Water,Beverages,1,100,0.0,Card
+2636,2026-04-07,Wellawatte,Bottled Water,Beverages,5,100,0.0,Cash
+2637,2026-01-30,Dehiwala,Shampoo,Personal Care,1,650,0.0,Cash
+2638,2026-04-22,Dehiwala,Rice 5kg,Groceries,3,1200,0.1,Cash
+2639,2026-02-02,Colombo 03,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+2640,2026-02-19,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+2641,2026-05-10,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+2642,2026-01-10,Dehiwala,Milk Powder 400g,Groceries,1,950,0.05,Card
+2643,2026-03-22,Dehiwala,Notebook,Stationery,-1,220,0.0,Cash
+2644,2026-04-18,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+2645,2026-01-24,Colombo 03,Shampoo,Personal Care,5,650,0.0,Cash
+2646,2026-02-23,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Card
+2647,2026-03-03,Colombo 03,Bottled Water,Beverages,2,100,0.0,Card
+2648,2026-04-30,Dehiwala,Bottled Water,Beverages,1,100,0.0,Card
+2649,2026-06-25,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+2650,2026-05-31,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+2651,2026-02-04,Colombo 03,Rice 5kg,Groceries,3,1200,0.05,Card
+2652,2026-01-04,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2653,2026-01-10,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Cash
+2654,2026-04-18,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+2655,2026-01-29,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Cash
+2656,2026-02-11,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+2657,2026-06-02,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+2658,2026-06-07,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Cash
+2659,2026-06-01,Colombo 03,Soap,Personal Care,1,140,0.0,Card
+2660,2026-02-15,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+2661,2026-04-22,Wellawatte,Notebook,Stationery,3,220,0.0,Card
+2662,2026-04-20,Colombo 03,Notebook,Stationery,4,220,0.1,Card
+2663,2026-02-03,Dehiwala,Milk Powder 400g,Groceries,2,950,0.0,Mobile Pay
+2664,2026-04-10,Dehiwala,Bottled Water,Beverages,4,100,0.1,Cash
+2665,2026-04-05,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Card
+2666,2026-03-13,Colombo 03,Bottled Water,Beverages,2,100,0.0,Cash
+2667,2026-05-16,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Card
+2668,2026-05-02,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Mobile Pay
+2669,2026-04-06,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Card
+2670,2026-05-11,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Card
+2671,2026-05-18,Wellawatte,Notebook,Stationery,2,220,0.1,
+2672,2026-04-13,Dehiwala,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+2673,2026-02-18,Wellawatte,Bottled Water,Beverages,2,100,0.1,Cash
+2674,2026-05-17,Dehiwala,Notebook,Stationery,4,220,0.0,Cash
+2675,2026-05-10,Dehiwala,Bottled Water,Beverages,4,100,0.0,Card
+2676,2026-06-27,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+2677,2026-01-27,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+2678,2026-03-17,Dehiwala,Biscuits Pack,Snacks,5,180,0.1,Cash
+2679,2026-06-16,Wellawatte,Rice 5kg,Groceries,2,1200,0.05,Card
+2680,2026-04-03,Wellawatte,Chocolate Bar,Snacks,2,250,0.1,Cash
+2681,2026-06-19,Colombo 03,Soap,Personal Care,5,140,0.1,Cash
+2682,2026-01-03,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2683,2026-01-07,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Cash
+2684,2026-05-24,Dehiwala,Milk Powder 400g,Groceries,1,950,0.05,Card
+2685,2026-03-06,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+2686,2026-04-04,Colombo 03,Rice 5kg,Groceries,-1,1200,0.05,Cash
+2687,2026-03-19,Dehiwala,Bottled Water,Beverages,4,100,0.0,Card
+2688,2026-03-15,Dehiwala,Soap,Personal Care,3,140,0.0,Cash
+2689,2026-06-19,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Cash
+2690,2026-01-17,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2691,2026-05-19,Dehiwala,Milk Powder 400g,Groceries,2,950,0.0,Cash
+2692,2026-06-10,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Card
+2693,2026-04-29, wellawatte ,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2694,2026-03-13,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+2695,2026-01-29,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2696,2026-05-03,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Cash
+2697,2026-03-26,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2698,2026-01-27,Colombo 03,Rice 5kg,Groceries,4,1200,0.05,Cash
+2699,2026-03-06,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Cash
+2700,2026-06-23,Dehiwala,Soap,Personal Care,2,140,0.0,Cash
+2701,2026-02-17,Dehiwala,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+2702,2026-02-02,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+2703,2026-05-03,Wellawatte,Soap,Personal Care,3,140,0.0,Cash
+2704,2026-02-05,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Card
+2705,2026-06-15,Wellawatte,Soap,Personal Care,-1,140,0.0,Cash
+2706,2026-06-04,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Card
+2707,2026-06-27,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+2708,2026-06-14,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+2709,2026-02-13,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+2710,2026-02-08,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Cash
+2711,2026-03-03,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Cash
+2712,2026-03-26,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+2713,2026-06-08,Colombo 03,Shampoo,Personal Care,4,650,0.0,Mobile Pay
+2714,2026-05-13,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2715,2026-04-26,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Card
+2716,2026-06-08,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+2717,2026-04-27,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Card
+2718,2026-03-10,Dehiwala,Rice 5kg,Groceries,2,1200,0.05,Cash
+2719,2026-03-16,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+2720,2026-04-04,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+2721,2026-01-16,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+2722,2026-05-14,Wellawatte,Shampoo,Personal Care,4,650,0.05,Cash
+2723,2026-04-28,Wellawatte,Bottled Water,Beverages,1,100,0.0,Card
+2724,2026-05-12,Wellawatte,Bottled Water,Beverages,1,100,0.0,Card
+2725,2026-04-07,Dehiwala,Milk Powder 400g,Groceries,5,950,0.05,Mobile Pay
+2726,2026-05-21,Dehiwala,Shampoo,Personal Care,1,650,0.0,Mobile Pay
+2727,2026-06-20,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+2728,2026-04-13,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Card
+2729,2026-03-21,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2730,2026-01-19,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+2731,2026-05-21,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Card
+2732,2026-06-12,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+2733,2026-05-06,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+2734,2026-06-05,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Card
+2735,2026-06-05,Wellawatte,Milk Powder 400g,Groceries,2,950,0.05,Mobile Pay
+2736,2026-05-24,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Mobile Pay
+2737,2026-04-01, wellawatte ,Notebook,Stationery,1,220,0.0,Card
+2738,2026-01-18,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+2739,2026-01-01,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+2740,2026-02-06,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Card
+2741,2026-03-19,Dehiwala,Soap,Personal Care,3,140,0.0,Card
+2742,2026-05-14,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Card
+2743,2026-03-24,Wellawatte,Soap,Personal Care,3,140,0.05,Card
+2744,2026-01-05,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.05,Card
+2745,2026-02-07,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Card
+2746,2026-06-26,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+2747,2026-06-27,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Mobile Pay
+2748,2026-03-09,Dehiwala,Shampoo,Personal Care,3,650,0.0,Cash
+2749,2026-05-25,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+2750,2026-05-10,Wellawatte,Chocolate Bar,Snacks,4,250,0.05,Card
+2751,2026-06-17,Wellawatte,Notebook,Stationery,3,220,0.05,Card
+2752,2026-06-09,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Card
+2753,2026-04-24,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.05,Mobile Pay
+2754,2026-03-13,Wellawatte,Chocolate Bar,Snacks,2,250,0.05,Cash
+2755,2026-04-23,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+2756,2026-02-27,Colombo 03,Shampoo,Personal Care,4,650,0.05,Mobile Pay
+2757,2026-03-04,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+2758,2026-04-20,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+2759,2026-04-13,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2760,2026-04-15,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Cash
+2761,2026-03-11,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+2762,2026-03-15,Colombo 03,Bottled Water,Beverages,2,100,0.1,Card
+2763,2026-01-02,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+2764,2026-04-19,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Cash
+2765,2026-04-14,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Card
+2766,2026-06-18,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+2767,2026-04-01,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Card
+2768,2026-03-26,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+2769,2026-01-13,Dehiwala,Notebook,Stationery,2,220,0.1,Cash
+2770,2026-02-05,Dehiwala,Milk Powder 400g,Groceries,2,950,0.0,Cash
+2771,2026-03-02,Wellawatte,Notebook,Stationery,1,220,0.0,Mobile Pay
+2772,2026-03-09,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2773,2026-03-07,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Card
+2774,2026-03-12,Colombo 03,Bottled Water,Beverages,1,100,0.1,Card
+2775,2026-05-19,Wellawatte,Bottled Water,Beverages,1,100,0.0,Mobile Pay
+2776,2026-01-24,Wellawatte,Shampoo,Personal Care,1,650,0.0,Cash
+2777,2026-03-01,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Cash
+2778,2026-01-30,Colombo 03,Chocolate Bar,Snacks,3,250,0.05,Mobile Pay
+2779,2026-02-25,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+2780,2026-05-04,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Card
+2781,2026-01-09,Colombo 03,Bottled Water,Beverages,2,100,0.0,Cash
+2782,2026-03-03,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Mobile Pay
+2783,2026-01-05,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+2784,2026-06-21,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+2785,2026-05-11,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+2786,2026-02-13,Dehiwala,Soft Drink 1L,Beverages,5,320,0.1,Card
+2787,2026-02-05,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Card
+2788,2026-01-18,Wellawatte,Biscuits Pack,Snacks,3,180,0.05,Cash
+2789,2026-03-27,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+2790,2026-05-16,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,
+2791,2026-04-16,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Cash
+2792,2026-06-08,Dehiwala,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+2793,2026-03-03,Colombo 03,Soft Drink 1L,Beverages,2,320,0.0,Cash
+2794,2026-02-20,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Card
+2795,2026-03-28,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Cash
+2796,2026-02-06,Colombo 03,Notebook,Stationery,2,220,0.0,Card
+2797,2026-06-25,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+2798,2026-02-03,Wellawatte,Chocolate Bar,Snacks,4,250,0.05,Cash
+2799,2026-03-28,Dehiwala,Chocolate Bar,Snacks,1,250,0.0,Cash
+2800,2026-04-04,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Card
+2801,2026-01-11,Wellawatte,Notebook,Stationery,3,220,0.0,Cash
+2802,2026-03-26,Wellawatte,Biscuits Pack,Snacks,4,180,0.05,Card
+2803,2026-03-23,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2804,2026-02-16,Wellawatte,Notebook,Stationery,2,220,0.0,Card
+2805,2026-01-24,Colombo 03,Bottled Water,Beverages,4,100,0.0,Card
+2806,2026-01-09,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Cash
+2807,2026-01-02,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+2808,2026-03-28,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+2809,2026-01-17,Wellawatte,Soft Drink 1L,Beverages,1,320,0.1,Card
+2810,2026-06-22,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Mobile Pay
+2811,2026-02-14,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+2812,2026-04-28,Colombo 03,Soap,Personal Care,4,140,0.0,Card
+2813,2026-05-02,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Card
+2814,2026-03-31,Colombo 03,Soft Drink 1L,Beverages,2,320,0.0,Card
+2815,2026-06-09,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+2816,2026-01-20,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+2817,2026-02-12,Colombo 03,Bottled Water,Beverages,4,100,0.0,Card
+2818,2026-02-15,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Mobile Pay
+2819,2026-01-25,Wellawatte,Rice 5kg,Groceries,3,1200,0.1,Cash
+2820,2026-02-23,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Mobile Pay
+2821,2026-02-26,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Mobile Pay
+2822,2026-05-18,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2823,2026-02-24,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+2824,2026-06-07,Wellawatte,Shampoo,Personal Care,4,650,0.0,Mobile Pay
+2825,2026-05-20,Wellawatte,Soft Drink 1L,Beverages,4,320,0.1,Cash
+2826,2026-06-12,Colombo 03,Shampoo,Personal Care,2,650,0.0,Card
+2827,2026-01-19,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+2828,2026-06-27,Colombo 03,Shampoo,Personal Care,1,650,0.0,Card
+2829,2026-04-21,Colombo 03,Chocolate Bar,Snacks,4,250,0.05,Cash
+2830,2026-06-26,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2831,2026-03-05,Dehiwala,Notebook,Stationery,2,220,0.1,Cash
+2832,2026-06-21,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+2833,2026-04-16,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+2834,2026-01-13,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Mobile Pay
+2835,2026-03-15,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Card
+2836,2026-01-25,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+2837,2026-06-19,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+2838,2026-02-24,Colombo 03,Soap,Personal Care,1,140,0.0,Cash
+2839,2026-02-10,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+2840,2026-04-10,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Card
+2841,2026-03-18,Dehiwala,Biscuits Pack,Snacks,5,180,0.05,Cash
+2842,2026-01-18,Colombo 03,Shampoo,Personal Care,2,650,0.0,Card
+2843,2026-05-27,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Card
+2844,2026-06-02,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Card
+2845,2026-05-14,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Card
+2846,2026-04-22,Dehiwala,Bottled Water,Beverages,4,100,0.0,Cash
+2847,2026-03-14,Colombo 03,Shampoo,Personal Care,1,650,0.0,Card
+2848,2026-04-08,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2849,2026-04-04,Dehiwala,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+2850,2026-01-30,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+2851,2026-01-15,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Cash
+2852,2026-02-15,Wellawatte,Rice 5kg,Groceries,4,1200,0.05,Cash
+2853,2026-03-23,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Cash
+2854,2026-01-29,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+2855,2026-01-20,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Cash
+2856,2026-06-03,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+2857,2026-03-09,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Mobile Pay
+2858,2026-04-16,Colombo 03,Chocolate Bar,Snacks,5,250,0.0,Cash
+2859,2026-04-05,Colombo 03,Bottled Water,Beverages,1,100,0.05,Card
+2860,2026-05-13,Colombo 03,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+2861,2026-05-14,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+2862,2026-02-23,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2863,2026-06-02,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2864,2026-03-08,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+2865,2026-05-31,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+2866,2026-03-14,Wellawatte,Biscuits Pack,Snacks,-1,180,0.0,Cash
+2867,2026-01-20,Wellawatte,Bottled Water,Beverages,2,100,0.0,Card
+2868,2026-05-17,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+2869,2026-01-06,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Cash
+2870,2026-05-20,Dehiwala,Chocolate Bar,Snacks,-1,250,0.0,Mobile Pay
+2871,2026-01-08,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+2872,2026-02-07,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+2873,2026-04-19,Dehiwala,Soap,Personal Care,3,140,0.0,Mobile Pay
+2874,2026-06-19,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+2875,2026-03-15,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Card
+2876,2026-01-22,Colombo 03,Biscuits Pack,Snacks,-1,180,0.0,Cash
+2877,2026-02-11,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+2878,2026-06-11,Colombo 03,Soap,Personal Care,5,140,0.0,Cash
+2879,2026-05-11,Wellawatte,Chocolate Bar,Snacks,4,250,0.1,Card
+2880,2026-01-19,Dehiwala,Notebook,Stationery,1,220,0.1,Cash
+2881,2026-03-11,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+2882,2026-02-17,Dehiwala,Soap,Personal Care,1,140,0.0,Cash
+2883,2026-02-02,Dehiwala,Soap,Personal Care,2,140,0.0,Cash
+2884,2026-06-02,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2885,2026-04-22,Dehiwala,Cooking Oil 1L,Groceries,-1,1050,0.0,Card
+2886,2026-02-02,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+2887,2026-04-28,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+2888,2026-03-16,Dehiwala,Notebook,Stationery,4,220,0.0,Mobile Pay
+2889,2026-01-12,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Card
+2890,2026-03-22,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+2891,2026-02-03,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+2892,2026-02-14,Wellawatte,Bottled Water,Beverages,2,100,0.05,Mobile Pay
+2893,2026-06-08,Dehiwala,Notebook,Stationery,2,220,0.0,Mobile Pay
+2894,2026-05-08,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Cash
+2895,2026-01-25,Colombo 03,Bottled Water,Beverages,3,100,0.0,Cash
+2896,2026-06-03,Dehiwala,Soap,Personal Care,2,140,0.0,Card
+2897,2026-04-14,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+2898,2026-06-07,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Cash
+2899,2026-05-15,Wellawatte,Bottled Water,Beverages,4,100,0.1,Cash
+2900,2026-03-03,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Card
+2901,2026-04-07,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+2902,2026-04-06,Wellawatte,Shampoo,Personal Care,1,650,0.0,Card
+2903,2026-05-10,Wellawatte,Chocolate Bar,Snacks,1,250,0.1,Card
+2904,2026-02-14,Colombo 03,Soap,Personal Care,3,140,0.0,Card
+2905,2026-03-01,Wellawatte,Soap,Personal Care,3,140,0.1,Cash
+2906,2026-02-14,Wellawatte,Shampoo,Personal Care,4,650,0.0,Mobile Pay
+2907,2026-02-23,Colombo 03,Chocolate Bar,Snacks,5,250,0.0,Cash
+2908,2026-01-30,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.05,Cash
+2909,2026-01-07,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Cash
+2910,2026-06-19,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Cash
+2911,2026-01-14,Colombo 03,Soft Drink 1L,Beverages,4,320,0.1,Card
+2912,2026-06-09,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Cash
+2913,2026-01-01,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Mobile Pay
+2914,2026-05-20,Colombo 03,Rice 5kg,Groceries,1,1200,0.05,Cash
+2915,2026-03-01,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.05,Mobile Pay
+2916,2026-04-04,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.1,Card
+2917,2026-02-20,Wellawatte,Soft Drink 1L,Beverages,3,320,0.05,Cash
+2918,2026-03-30,Colombo 03,Shampoo,Personal Care,1,650,0.0,Card
+2919,2026-03-23,Dehiwala,Rice 5kg,Groceries,1,1200,0.1,Cash
+2920,2026-04-06,Wellawatte,Soap,Personal Care,1,140,0.0,Mobile Pay
+2921,2026-03-12,Colombo 03,Soap,Personal Care,4,140,0.0,Card
+2922,2026-04-07,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Card
+2923,2026-05-29,Colombo 03,Soft Drink 1L,Beverages,4,320,0.05,
+2924,2026-03-20,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+2925,2026-03-07,Wellawatte,Milk Powder 400g,Groceries,1,950,0.05,Card
+2926,2026-01-24,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Card
+2927,2026-03-06,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+2928,2026-01-23,Dehiwala,Soap,Personal Care,4,140,0.0,Cash
+2929,2026-02-02,Dehiwala,Soap,Personal Care,2,140,0.0,Card
+2930,2026-06-21,Wellawatte,Shampoo,Personal Care,1,650,0.0,Card
+2931,2026-01-17,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Mobile Pay
+2932,2026-03-28,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Card
+2933,2026-05-31,Colombo 03,Notebook,Stationery,1,220,0.0,Card
+2934,2026-06-21,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+2935,2026-01-27,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Card
+2936,2026-01-30,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+2937,2026-03-09,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Mobile Pay
+2938,2026-04-10,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+2939,2026-06-22,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+2940,2026-02-07,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+2941,2026-01-30,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+2942,2026-02-15,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Cash
+2943,2026-06-07,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Card
+2944,2026-01-06,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Cash
+2945,2026-03-10,Dehiwala,Soap,Personal Care,4,140,0.0,Cash
+2946,2026-01-22,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Card
+2947,2026-01-29,Dehiwala,Bottled Water,Beverages,4,100,0.1,Mobile Pay
+2948,2026-06-15,Dehiwala,Bottled Water,Beverages,2,100,0.0,Cash
+2949,2026-01-01,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Mobile Pay
+2950,2026-02-27,Wellawatte,Shampoo,Personal Care,4,650,0.05,Cash
+2951,2026-06-14,Wellawatte,Bottled Water,Beverages,1,100,0.0,Mobile Pay
+2952,2026-04-20,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Card
+2953,2026-01-13,Wellawatte,Rice 5kg,Groceries,5,1200,0.05,Mobile Pay
+2954,2026-03-25,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Mobile Pay
+2955,2026-06-24,Dehiwala,Notebook,Stationery,1,220,0.05,Mobile Pay
+2956,2026-03-14,Dehiwala,Shampoo,Personal Care,3,650,0.0,Card
+2957,2026-04-06,Dehiwala,Soap,Personal Care,3,140,0.0,Cash
+2958,2026-04-06,Colombo 03,Soap,Personal Care,3,140,0.0,Cash
+2959,2026-04-29,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Card
+2960,2026-02-03,Dehiwala,Shampoo,Personal Care,5,650,0.1,Cash
+2961,2026-06-01,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+2962,2026-06-27,Wellawatte,Shampoo,Personal Care,1,650,0.0,Cash
+2963,2026-01-26,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+2964,2026-05-28,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+2965,2026-05-28,Colombo 03,Bottled Water,Beverages,2,100,0.0,Mobile Pay
+2966,2026-05-14,Wellawatte,Shampoo,Personal Care,2,650,0.05,Mobile Pay
+2967,2026-03-08,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2968,2026-03-26,Dehiwala,Biscuits Pack,Snacks,2,180,0.05,Card
+2969,2026-06-01,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Cash
+2970,2026-01-28,Wellawatte,Notebook,Stationery,5,220,0.0,Mobile Pay
+2971,2026-05-30, wellawatte ,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+2972,2026-06-15,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Cash
+2973,2026-05-03,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Cash
+2974,2026-03-03,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+2975,2026-04-11,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+2976,2026-01-10,Wellawatte,Biscuits Pack,Snacks,1,180,0.05,Mobile Pay
+2977,2026-06-17,Colombo 03,Shampoo,Personal Care,4,650,0.05,Cash
+2978,2026-03-03,Wellawatte,Soap,Personal Care,3,140,0.1,Mobile Pay
+2979,2026-01-11,Colombo 03,Soap,Personal Care,4,140,0.05,Mobile Pay
+2980,2026-05-24,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Mobile Pay
+2981,2026-04-29,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+2982,2026-04-23,Wellawatte,Bottled Water,Beverages,2,100,0.05,Cash
+2983,2026-01-10,Wellawatte,Shampoo,Personal Care,5,650,0.1,Mobile Pay
+2984,2026-05-16,Wellawatte,Soft Drink 1L,Beverages,4,320,0.1,Card
+2985,2026-04-25,Colombo 03,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+2986,2026-05-23,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+2987,2026-05-29,Wellawatte,Bottled Water,Beverages,5,100,0.1,Cash
+2988,2026-02-08,Dehiwala,Bottled Water,Beverages,2,100,0.1,Mobile Pay
+2989,2026-02-07,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+2990,2026-06-16,Dehiwala,Chocolate Bar,Snacks,5,250,0.05,Cash
+2991,2026-04-06,Colombo 03,Soft Drink 1L,Beverages,2,320,0.0,Card
+2992,2026-03-20,Colombo 03,Rice 5kg,Groceries,2,1200,0.1,Cash
+2993,2026-02-21,Colombo 03,Soap,Personal Care,5,140,0.0,Card
+2994,2026-04-26,Wellawatte,Soft Drink 1L,Beverages,5,320,0.05,Cash
+2995,2026-05-16,Dehiwala,Milk Powder 400g,Groceries,2,950,0.0,Cash
+2996,2026-01-01,Dehiwala,Shampoo,Personal Care,2,650,0.0,Cash
+2997,2026-04-10,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+2998,2026-06-28,Dehiwala,Bottled Water,Beverages,1,100,0.0,Cash
+2999,2026-02-20,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+3000,2026-02-20,Dehiwala,Soap,Personal Care,2,140,0.1,Cash
+3001,2026-06-08,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Card
+3002,2026-01-12,Wellawatte,Soft Drink 1L,Beverages,1,320,0.05,Card
+3003,2026-03-13,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Card
+3004,2026-03-24,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+3005,2026-05-24,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+3006,2026-01-24,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+3007,2026-03-20,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+3008,2026-01-28,Colombo 03,Shampoo,Personal Care,4,650,0.05,Mobile Pay
+3009,2026-05-22,Wellawatte,Bottled Water,Beverages,2,100,0.05,Mobile Pay
+3010,2026-04-24,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+3011,2026-03-31,Colombo 03,Notebook,Stationery,3,220,0.1,Mobile Pay
+3012,2026-03-12,Dehiwala,Bottled Water,Beverages,2,100,0.0,Cash
+3013,2026-01-28,Colombo 03,Notebook,Stationery,1,220,0.0,Card
+3014,2026-06-15,Wellawatte,Notebook,Stationery,1,220,0.0,Mobile Pay
+3015,2026-04-27,Dehiwala,Soap,Personal Care,3,140,0.0,Card
+3016,2026-02-27,Colombo 03,Bottled Water,Beverages,3,100,0.0,Cash
+3017,2026-03-16,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3018,2026-05-11,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+3019,2026-05-10,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+3020,2026-03-24,Colombo 03,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+3021,2026-02-24,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+3022,2026-04-29,Dehiwala,Soap,Personal Care,1,140,0.0,Cash
+3023,2026-04-29,Dehiwala,Rice 5kg,Groceries,4,1200,0.1,Card
+3024,2026-04-18,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+3025,2026-01-14,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Card
+3026,2026-03-27,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Cash
+3027,2026-04-21,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+3028,2026-06-21,Dehiwala,Milk Powder 400g,Groceries,-1,950,0.0,Card
+3029,2026-04-05,Colombo 03,Shampoo,Personal Care,2,650,0.1,Card
+3030,2026-03-03,Dehiwala,Chocolate Bar,Snacks,1,250,0.0,Card
+3031,2026-04-11,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+3032,2026-02-01,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Card
+3033,2026-01-17,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Cash
+3034,2026-05-03,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Cash
+3035,2026-06-27,Dehiwala,Bottled Water,Beverages,3,100,0.0,Card
+3036,2026-06-02,Dehiwala,Shampoo,Personal Care,1,650,0.05,Card
+3037,2026-04-16,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+3038,2026-01-08,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+3039,2026-06-27,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Mobile Pay
+3040,2026-03-22,Dehiwala,Biscuits Pack,Snacks,3,180,0.05,Cash
+3041,2026-02-22,Dehiwala,Soap,Personal Care,4,140,0.0,Card
+3042,2026-06-10,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+3043,2026-05-15,Colombo 03,Soap,Personal Care,2,140,0.05,Card
+3044,2026-05-15,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+3045,2026-02-19,Colombo 03,Biscuits Pack,Snacks,2,180,0.1,Mobile Pay
+3046,2026-06-28,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Cash
+3047,2026-03-23,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+3048,2026-04-06,Wellawatte,Notebook,Stationery,4,220,0.1,Mobile Pay
+3049,2026-05-16,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+3050,2026-04-29,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+3051,2026-02-01,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+3052,2026-02-24,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+3053,2026-03-07,Dehiwala,Biscuits Pack,Snacks,5,180,0.05,Mobile Pay
+3054,2026-06-20,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Mobile Pay
+3055,2026-05-09,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.1,Cash
+3056,2026-03-07,Colombo 03,Shampoo,Personal Care,1,650,0.0,Cash
+3057,2026-05-13,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Card
+3058,2026-05-13,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+3059,2026-03-12,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3060,2026-03-14,Wellawatte,Chocolate Bar,Snacks,5,250,0.05,Cash
+3061,2026-06-10,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+3062,2026-04-12,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+3063,2026-01-27,Wellawatte,Soap,Personal Care,3,140,0.0,Card
+3064,2026-05-10,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Cash
+3065,2026-04-17,Wellawatte,Notebook,Stationery,5,220,0.1,Cash
+3066,2026-04-02,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+3067,2026-05-11,Dehiwala,Soap,Personal Care,5,140,0.0,Mobile Pay
+3068,2026-06-13,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Card
+3069,2026-03-01,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+3070,2026-03-17,Wellawatte,Biscuits Pack,Snacks,5,180,0.1,Card
+3071,2026-02-04,Dehiwala,Bottled Water,Beverages,2,100,0.0,Card
+3072,2026-04-27, wellawatte ,Milk Powder 400g,Groceries,4,950,0.0,Card
+3073,2026-03-14,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+3074,2026-03-03,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Card
+3075,2026-05-06,Dehiwala,Biscuits Pack,Snacks,2,180,0.1,Cash
+3076,2026-03-15,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Cash
+3077,2026-03-25,Wellawatte,Shampoo,Personal Care,3,650,0.0,Cash
+3078,2026-03-21,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+3079,2026-02-16,Wellawatte,Bottled Water,Beverages,4,100,0.1,Cash
+3080,2026-01-23,Dehiwala,Rice 5kg,Groceries,1,1200,0.1,Card
+3081,2026-05-29,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+3082,2026-01-17,Colombo 03,Shampoo,Personal Care,5,650,0.0,Cash
+3083,2026-02-28,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Cash
+3084,2026-05-01,Colombo 03,Bottled Water,Beverages,3,100,0.0,Cash
+3085,2026-01-24,Wellawatte,Soap,Personal Care,1,140,0.0,Card
+3086,2026-04-28,Dehiwala,Shampoo,Personal Care,3,650,0.05,Cash
+3087,2026-05-12,Colombo 03,Biscuits Pack,Snacks,3,180,0.1,Cash
+3088,2026-04-30,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+3089,2026-02-24,Dehiwala,Bottled Water,Beverages,1,100,0.0,Cash
+3090,2026-01-04,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+3091,2026-06-09,Colombo 03,Shampoo,Personal Care,3,650,0.0,Cash
+3092,2026-02-28,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Card
+3093,2026-05-25,Colombo 03,Shampoo,Personal Care,1,650,0.0,Mobile Pay
+3094,2026-02-05,Wellawatte,Rice 5kg,Groceries,5,1200,0.1,Card
+3095,2026-01-30,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+3096,2026-05-21,Dehiwala,Notebook,Stationery,4,220,0.05,Cash
+3097,2026-06-19,Wellawatte,Soap,Personal Care,4,140,0.0,Card
+3098,2026-06-04,Colombo 03,Soap,Personal Care,4,140,0.0,Cash
+3099,2026-05-16,Wellawatte,Notebook,Stationery,1,220,0.0,Mobile Pay
+3100,2026-02-14,Wellawatte,Biscuits Pack,Snacks,3,180,0.1,Card
+3101,2026-06-14,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+3102,2026-05-01,Wellawatte,Milk Powder 400g,Groceries,-1,950,0.0,Cash
+3103,2026-01-31,Colombo 03,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+3104,2026-01-24,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Mobile Pay
+3105,2026-06-06,Dehiwala,Soap,Personal Care,2,140,0.0,Mobile Pay
+3106,2026-02-19,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+3107,2026-05-18,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Card
+3108,2026-01-25,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.05,Cash
+3109,2026-02-20,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Cash
+3110,2026-02-21,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+3111,2026-02-20,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Mobile Pay
+3112,2026-05-02,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+3113,2026-06-14,Wellawatte,Soft Drink 1L,Beverages,5,320,0.1,Cash
+3114,2026-06-13,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+3115,2026-05-14,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Cash
+3116,2026-02-06,Colombo 03,Bottled Water,Beverages,2,100,0.1,Cash
+3117,2026-06-22,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+3118,2026-04-08,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+3119,2026-04-09,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Card
+3120,2026-05-07,Colombo 03,Notebook,Stationery,1,220,0.0,Cash
+3121,2026-05-19,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Cash
+3122,2026-06-21,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+3123,2026-04-15,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+3124,2026-04-20,Wellawatte,Shampoo,Personal Care,2,650,0.0,Card
+3125,2026-05-15,Dehiwala,Bottled Water,Beverages,4,100,0.1,Card
+3126,2026-02-15,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+3127,2026-02-25,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+3128,2026-04-23,Wellawatte,Bottled Water,Beverages,1,100,0.0,Card
+3129,2026-01-12,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+3130,2026-02-27,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Cash
+3131,2026-05-10,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+3132,2026-06-25,Wellawatte,Notebook,Stationery,2,220,0.05,Mobile Pay
+3133,2026-04-04,Wellawatte,Soft Drink 1L,Beverages,4,320,0.05,Mobile Pay
+3134,2026-03-13,Dehiwala,Biscuits Pack,Snacks,4,180,0.05,Card
+3135,2026-03-21,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Card
+3136,2026-05-04,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Cash
+3137,2026-04-09,Dehiwala,Shampoo,Personal Care,4,650,0.0,Card
+3138,2026-01-05,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Mobile Pay
+3139,2026-04-08,Colombo 03,Shampoo,Personal Care,3,650,0.0,Cash
+3140,2026-03-14,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Card
+3141,2026-05-07,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+3142,2026-06-07,Wellawatte,Rice 5kg,Groceries,-1,1200,0.0,Cash
+3143,2026-06-23,Colombo 03,Shampoo,Personal Care,5,650,0.0,Card
+3144,2026-04-20,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Card
+3145,2026-03-07,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+3146,2026-03-21,Colombo 03,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+3147,2026-02-01,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+3148,2026-06-18,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Mobile Pay
+3149,2026-06-02,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.05,Card
+3150,2026-06-03,Colombo 03,Soap,Personal Care,2,140,0.0,Mobile Pay
+3151,2026-03-01,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,
+3152,2026-02-27,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3153,2026-06-04,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+3154,2026-04-09,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.05,Cash
+3155,2026-05-07,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+3156,2026-03-30,Wellawatte,Rice 5kg,Groceries,4,1200,0.1,Card
+3157,2026-03-21,Dehiwala,Milk Powder 400g,Groceries,2,950,0.05,Card
+3158,2026-04-24,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Mobile Pay
+3159,2026-05-27,Wellawatte,Soap,Personal Care,4,140,0.0,Card
+3160,2026-03-02,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+3161,2026-05-26,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+3162,2026-02-13,Colombo 03,Soap,Personal Care,4,140,0.0,Card
+3163,2026-03-14,Wellawatte,Soap,Personal Care,3,140,0.0,Mobile Pay
+3164,2026-06-14,Dehiwala,Bottled Water,Beverages,2,100,0.0,Card
+3165,2026-06-21,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+3166,2026-06-16,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+3167,2026-02-26,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+3168,2026-06-01,Dehiwala,Milk Powder 400g,Groceries,4,950,0.1,Card
+3169,2026-06-18,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Card
+3170,2026-06-26,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Card
+3171,2026-01-04,Wellawatte,Biscuits Pack,Snacks,3,180,0.1,Mobile Pay
+3172,2026-05-15,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3173,2026-06-29,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+3174,2026-05-18,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Card
+3175,2026-02-11,Colombo 03,Shampoo,Personal Care,1,650,0.0,Cash
+3176,2026-05-18,Colombo 03,Soap,Personal Care,2,140,0.05,Cash
+3177,2026-01-19,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Card
+3178,2026-03-28,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+3179,2026-04-23,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+3180,2026-03-24,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+3181,2026-05-06,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+3182,2026-02-13,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+3183,2026-04-20,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Card
+3184,2026-04-27,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Cash
+3185,2026-04-25,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Mobile Pay
+3186,2026-02-22,Wellawatte,Rice 5kg,Groceries,3,1200,0.1,Cash
+3187,2026-02-24,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+3188,2026-02-16,Colombo 03,Notebook,Stationery,1,220,0.0,Cash
+3189,2026-03-25,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Card
+3190,2026-04-16,Wellawatte,Biscuits Pack,Snacks,3,180,0.05,Mobile Pay
+3191,2026-03-07,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+3192,2026-03-15,Wellawatte,Soft Drink 1L,Beverages,4,320,0.05,Card
+3193,2026-02-21,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Card
+3194,2026-02-09,Colombo 03,Soft Drink 1L,Beverages,5,320,0.1,Mobile Pay
+3195,2026-04-29,Colombo 03,Bottled Water,Beverages,1,100,0.05,Mobile Pay
+3196,2026-05-27,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Card
+3197,2026-02-22,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3198,2026-06-04,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Cash
+3199,2026-04-13,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Mobile Pay
+3200,2026-01-31,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Card
+3201,2026-03-07,Colombo 03,Soap,Personal Care,5,140,0.0,Card
+3202,2026-01-02,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.1,Mobile Pay
+3203,2026-01-08,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+3204,2026-03-02,Wellawatte,Bottled Water,Beverages,1,100,0.0,Card
+3205,2026-03-23,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Mobile Pay
+3206,2026-05-24,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Cash
+3207,2026-01-25,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Card
+3208,2026-06-01,Colombo 03,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+3209,2026-02-12,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+3210,2026-01-25,Wellawatte,Bottled Water,Beverages,3,100,0.1,Cash
+3211,2026-05-06,Colombo 03,Soap,Personal Care,3,140,0.0,Card
+3212,2026-05-20,Dehiwala,Bottled Water,Beverages,3,100,0.1,Card
+3213,2026-04-19,Wellawatte,Notebook,Stationery,1,220,0.0,Cash
+3214,2026-01-21,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+3215,2026-01-21,Wellawatte,Soap,Personal Care,3,140,0.0,Cash
+3216,2026-03-12,Wellawatte,Shampoo,Personal Care,3,650,0.0,Cash
+3217,2026-03-23,Dehiwala,Bottled Water,Beverages,3,100,0.05,Mobile Pay
+3218,2026-06-29,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+3219,2026-02-21,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+3220,2026-02-04,Dehiwala,Chocolate Bar,Snacks,4,250,0.05,Cash
+3221,2026-06-20,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+3222,2026-01-28,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+3223,2026-01-05,Wellawatte,Soap,Personal Care,3,140,0.0,Mobile Pay
+3224,2026-03-18,Colombo 03,Biscuits Pack,Snacks,4,180,0.1,Mobile Pay
+3225,2026-03-14,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+3226,2026-04-22,Wellawatte,Shampoo,Personal Care,2,650,0.0,Mobile Pay
+3227,2026-06-07,Wellawatte,Notebook,Stationery,5,220,0.0,Cash
+3228,2026-06-17,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3229,2026-02-22,Colombo 03,Bottled Water,Beverages,3,100,0.1,Card
+3230,2026-06-26,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+3231,2026-04-24,Wellawatte,Soap,Personal Care,5,140,0.0,Mobile Pay
+3232,2026-01-13,Dehiwala,Soap,Personal Care,2,140,0.0,Cash
+3233,2026-06-18,Wellawatte,Soft Drink 1L,Beverages,1,320,0.1,Card
+3234,2026-01-25,Dehiwala,Soft Drink 1L,Beverages,3,320,0.0,Cash
+3235,2026-04-16,Colombo 03,Milk Powder 400g,Groceries,1,950,0.05,Cash
+3236,2026-05-23,Colombo 03,Notebook,Stationery,5,220,0.0,Cash
+3237,2026-02-14,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.1,Mobile Pay
+3238,2026-02-18,Dehiwala,Bottled Water,Beverages,4,100,0.0,Card
+3239,2026-03-27,Colombo 03,Shampoo,Personal Care,5,650,0.0,Card
+3240,2026-06-09,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Cash
+3241,2026-02-10,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3242,2026-04-30,Wellawatte,Milk Powder 400g,Groceries,3,950,0.1,Cash
+3243,2026-03-23,Colombo 03,Soap,Personal Care,2,140,0.1,Mobile Pay
+3244,2026-01-21,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+3245,2026-05-08,Dehiwala,Rice 5kg,Groceries,3,1200,0.1,Cash
+3246,2026-05-30,Colombo 03,Bottled Water,Beverages,4,100,0.0,Card
+3247,2026-04-14,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+3248,2026-02-01,Colombo 03,Soap,Personal Care,4,140,0.0,Cash
+3249,2026-01-29,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+3250,2026-03-18,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3251,2026-04-02,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Card
+3252,2026-04-10,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Cash
+3253,2026-02-13,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Card
+3254,2026-04-01,Wellawatte,Bottled Water,Beverages,4,100,0.05,Cash
+3255,2026-02-23,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+3256,2026-05-04,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Mobile Pay
+3257,2026-05-24,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3258,2026-04-28,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3259,2026-01-01,Colombo 03,Soap,Personal Care,4,140,0.0,Cash
+3260,2026-06-28,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Mobile Pay
+3261,2026-01-05,Colombo 03,Notebook,Stationery,2,220,0.0,Card
+3262,2026-06-29,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Card
+3263,2026-01-06,Colombo 03,Rice 5kg,Groceries,4,1200,0.05,Cash
+3264,2026-04-03,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.1,Cash
+3265,2026-01-20,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Card
+3266,2026-01-18,Wellawatte,Shampoo,Personal Care,3,650,0.1,Card
+3267,2026-05-04,Colombo 03,Chocolate Bar,Snacks,1,250,0.1,Mobile Pay
+3268,2026-05-12,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+3269,2026-01-22,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+3270,2026-06-25,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Card
+3271,2026-02-27,Wellawatte,Soap,Personal Care,3,140,0.0,Mobile Pay
+3272,2026-02-27,Wellawatte,Notebook,Stationery,4,220,0.0,Mobile Pay
+3273,2026-02-23,Dehiwala,Bottled Water,Beverages,3,100,0.1,Mobile Pay
+3274,2026-03-25,Wellawatte,Shampoo,Personal Care,2,650,0.0,Mobile Pay
+3275,2026-02-02,Wellawatte,Shampoo,Personal Care,1,650,0.0,Cash
+3276,2026-03-18,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Card
+3277,2026-02-07,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+3278,2026-01-10,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+3279,2026-03-08,Wellawatte,Bottled Water,Beverages,1,100,0.1,Card
+3280,2026-05-02,Wellawatte,Notebook,Stationery,3,220,0.0,Cash
+3281,2026-05-18,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+3282,2026-03-05,Colombo 03,Shampoo,Personal Care,2,650,0.0,Cash
+3283,2026-02-28,Colombo 03,Soap,Personal Care,1,140,0.0,Card
+3284,2026-05-22,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+3285,2026-05-03,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Card
+3286,2026-05-30,Wellawatte,Soap,Personal Care,4,140,0.0,Cash
+3287,2026-06-13,Dehiwala,Notebook,Stationery,1,220,0.0,Card
+3288,2026-05-28,Dehiwala,Milk Powder 400g,Groceries,2,950,0.05,Cash
+3289,2026-06-18,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+3290,2026-03-16,Wellawatte,Bottled Water,Beverages,4,100,0.0,Cash
+3291,2026-03-13,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+3292,2026-02-27,Wellawatte,Biscuits Pack,Snacks,2,180,0.1,Cash
+3293,2026-02-12,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+3294,2026-05-15,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+3295,2026-05-09,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3296,2026-05-25,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+3297,2026-01-31,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3298,2026-03-30,Dehiwala,Bottled Water,Beverages,3,100,0.0,Cash
+3299,2026-02-09,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+3300,2026-06-10,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+3301,2026-02-18,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Mobile Pay
+3302,2026-01-26,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+3303,2026-04-13,Dehiwala,Biscuits Pack,Snacks,-1,180,0.0,Card
+3304,2026-06-08,Dehiwala,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3305,2026-06-14,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+3306,2026-01-18,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3307,2026-02-28,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+3308,2026-01-28,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Mobile Pay
+3309,2026-02-25,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+3310,2026-04-07,Wellawatte,Shampoo,Personal Care,2,650,0.1,Cash
+3311,2026-02-20,Wellawatte,Soft Drink 1L,Beverages,5,320,0.05,Cash
+3312,2026-01-13,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Cash
+3313,2026-04-02,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Mobile Pay
+3314,2026-01-10,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+3315,2026-02-10,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Mobile Pay
+3316,2026-01-01,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Cash
+3317,2026-01-16,Wellawatte,Biscuits Pack,Snacks,1,180,0.05,Card
+3318,2026-03-20,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.05,Card
+3319,2026-06-03,Colombo 03,Bottled Water,Beverages,4,100,0.0,Card
+3320,2026-05-20,Wellawatte,Shampoo,Personal Care,4,650,0.0,Card
+3321,2026-01-18,Wellawatte,Bottled Water,Beverages,4,100,0.0,Card
+3322,2026-01-07,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Card
+3323,2026-03-02,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+3324,2026-04-28,Dehiwala,Rice 5kg,Groceries,1,1200,0.1,Cash
+3325,2026-05-15,Wellawatte,Bottled Water,Beverages,2,100,0.05,Cash
+3326,2026-05-29,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Card
+3327,2026-03-03,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3328,2026-01-31,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+3329,2026-01-05,Dehiwala,Soap,Personal Care,1,140,0.05,Mobile Pay
+3330,2026-01-27,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Cash
+3331,2026-01-12,Colombo 03,Chocolate Bar,Snacks,5,250,0.0,Cash
+3332,2026-06-04,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Card
+3333,2026-02-18,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+3334,2026-05-29,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Cash
+3335,2026-04-10,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+3336,2026-04-08,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+3337,2026-03-23,Wellawatte,Bottled Water,Beverages,2,100,0.05,Cash
+3338,2026-05-28,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+3339,2026-01-08,Colombo 03,Shampoo,Personal Care,4,650,0.0,Cash
+3340,2026-01-17,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+3341,2026-03-18,Colombo 03,Bottled Water,Beverages,5,100,0.0,Card
+3342,2026-03-13,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+3343,2026-04-09,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+3344,2026-05-13,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3345,2026-04-16,Colombo 03,Notebook,Stationery,4,220,0.05,Cash
+3346,2026-02-16,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+3347,2026-02-28,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+3348,2026-05-16,Wellawatte,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+3349,2026-02-06,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+3350,2026-04-01,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,
+3351,2026-04-07,Wellawatte,Biscuits Pack,Snacks,4,180,0.05,Cash
+3352,2026-05-16,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.05,Card
+3353,2026-05-09,Wellawatte,Biscuits Pack,Snacks,3,180,0.05,Card
+3354,2026-03-25,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+3355,2026-02-25,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+3356,2026-03-08,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+3357,2026-03-16,Colombo 03,Shampoo,Personal Care,2,650,0.0,Cash
+3358,2026-02-09,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Mobile Pay
+3359,2026-04-23,Wellawatte,Bottled Water,Beverages,2,100,0.05,Cash
+3360,2026-02-07,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,
+3361,2026-04-27,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Cash
+3362,2026-05-16,Colombo 03,Rice 5kg,Groceries,5,1200,0.05,Cash
+3363,2026-06-23,Dehiwala,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+3364,2026-01-22,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Card
+3365,2026-05-17,Colombo 03,Notebook,Stationery,5,220,0.0,Cash
+3366,2026-01-16,Dehiwala,Biscuits Pack,Snacks,1,180,0.1,Card
+3367,2026-03-02,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Mobile Pay
+3368,2026-02-01,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+3369,2026-01-30,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+3370,2026-02-01,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+3371,2026-01-08,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+3372,2026-05-29,Wellawatte,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3373,2026-01-12,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+3374,2026-03-13,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Cash
+3375,2026-05-06, wellawatte ,Notebook,Stationery,4,220,0.0,Cash
+3376,2026-06-28,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+3377,2026-06-03,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Cash
+3378,2026-01-25, wellawatte ,Notebook,Stationery,4,220,0.05,Card
+3379,2026-06-27,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+3380,2026-04-28,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+3381,2026-02-02,Colombo 03,Bottled Water,Beverages,2,100,0.0,Card
+3382,2026-03-22,Wellawatte,Soap,Personal Care,3,140,0.0,Cash
+3383,2026-06-15,Colombo 03,Bottled Water,Beverages,1,100,0.0,Card
+3384,2026-03-12,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+3385,2026-02-03,Wellawatte,Notebook,Stationery,2,220,0.0,Cash
+3386,2026-06-07,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Card
+3387,2026-06-21,Wellawatte,Notebook,Stationery,3,220,0.1,
+3388,2026-06-25,Colombo 03,Shampoo,Personal Care,5,650,0.0,Cash
+3389,2026-06-22,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+3390,2026-06-07,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3391,2026-03-23,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Card
+3392,2026-02-04,Colombo 03,Bottled Water,Beverages,2,100,0.0,Cash
+3393,2026-04-22,Colombo 03,Chocolate Bar,Snacks,-1,250,0.0,Cash
+3394,2026-02-09,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Mobile Pay
+3395,2026-03-27,Dehiwala,Soap,Personal Care,3,140,0.0,
+3396,2026-04-29,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3397,2026-06-20,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Card
+3398,2026-02-22,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+3399,2026-02-15,Wellawatte,Milk Powder 400g,Groceries,3,950,0.1,Cash
+3400,2026-05-13,Dehiwala,Milk Powder 400g,Groceries,1,950,0.0,Card
+3401,2026-01-02,Dehiwala,Milk Powder 400g,Groceries,2,950,0.0,Cash
+3402,2026-04-12,Colombo 03,Shampoo,Personal Care,5,650,0.0,Cash
+3403,2026-05-15,Wellawatte,Bottled Water,Beverages,1,100,0.0,Mobile Pay
+3404,2026-04-10,Wellawatte,Chocolate Bar,Snacks,1,250,0.05,Card
+3405,2026-03-11,Colombo 03,Biscuits Pack,Snacks,5,180,0.1,Mobile Pay
+3406,2026-05-30,Wellawatte,Bottled Water,Beverages,1,100,0.05,Mobile Pay
+3407,2026-03-08,Colombo 03,Shampoo,Personal Care,5,650,0.0,Cash
+3408,2026-05-08,Wellawatte,Soap,Personal Care,4,140,0.0,Card
+3409,2026-03-25,Colombo 03,Soft Drink 1L,Beverages,4,320,0.05,Cash
+3410,2026-01-05,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+3411,2026-04-06,Wellawatte,Chocolate Bar,Snacks,1,250,0.0,Cash
+3412,2026-01-09,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+3413,2026-06-17,Dehiwala,Soap,Personal Care,5,140,0.0,Cash
+3414,2026-04-19,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Card
+3415,2026-03-08,Dehiwala,Biscuits Pack,Snacks,3,180,0.0,Cash
+3416,2026-03-29,Colombo 03,Biscuits Pack,Snacks,5,180,0.05,Card
+3417,2026-04-22,Dehiwala,Chocolate Bar,Snacks,4,250,0.1,Mobile Pay
+3418,2026-02-16,Colombo 03,Soft Drink 1L,Beverages,1,320,0.05,Card
+3419,2026-02-21,Dehiwala,Bottled Water,Beverages,4,100,0.0,Cash
+3420,2026-03-17,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Cash
+3421,2026-02-16,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+3422,2026-05-17,Wellawatte,Soap,Personal Care,4,140,0.05,Card
+3423,2026-01-19,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+3424,2026-05-29,Wellawatte,Soap,Personal Care,3,140,0.1,Mobile Pay
+3425,2026-03-04,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+3426,2026-04-12,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3427,2026-01-29,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Cash
+3428,2026-03-11,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+3429,2026-05-16,Wellawatte,Milk Powder 400g,Groceries,4,950,0.1,Cash
+3430,2026-02-18,Dehiwala,Soap,Personal Care,1,140,0.0,Card
+3431,2026-01-24,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+3432,2026-04-04,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Card
+3433,2026-01-30,Colombo 03,Chocolate Bar,Snacks,3,250,0.05,
+3434,2026-02-26,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Mobile Pay
+3435,2026-03-23,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+3436,2026-04-12,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+3437,2026-04-26,Wellawatte,Biscuits Pack,Snacks,1,180,0.0,Cash
+3438,2026-05-02,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Card
+3439,2026-06-01,Dehiwala,Chocolate Bar,Snacks,5,250,0.1,Cash
+3440,2026-01-12,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Card
+3441,2026-03-07,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+3442,2026-01-01,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Card
+3443,2026-01-02,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Cash
+3444,2026-02-08,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+3445,2026-04-18,Wellawatte,Milk Powder 400g,Groceries,2,950,0.05,Card
+3446,2026-06-11,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+3447,2026-05-20, wellawatte ,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+3448,2026-04-27,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Card
+3449,2026-05-21,Colombo 03,Soap,Personal Care,5,140,0.0,Card
+3450,2026-01-31,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+3451,2026-06-01,Dehiwala,Biscuits Pack,Snacks,4,180,0.1,Card
+3452,2026-06-10,Dehiwala,Notebook,Stationery,5,220,0.0,Mobile Pay
+3453,2026-01-18,Wellawatte,Notebook,Stationery,4,220,0.0,Cash
+3454,2026-03-26,Wellawatte,Bottled Water,Beverages,4,100,0.1,Card
+3455,2026-05-30,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Card
+3456,2026-03-27,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Cash
+3457,2026-06-01,Wellawatte,Notebook,Stationery,3,220,0.1,Cash
+3458,2026-06-18,Wellawatte,Notebook,Stationery,5,220,0.05,Cash
+3459,2026-03-27,Dehiwala,Rice 5kg,Groceries,2,1200,0.0,Card
+3460,2026-01-11,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+3461,2026-03-03,Colombo 03,Biscuits Pack,Snacks,1,180,0.05,Card
+3462,2026-02-08,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Card
+3463,2026-03-27,Colombo 03,Bottled Water,Beverages,3,100,0.0,Card
+3464,2026-04-16,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.05,Cash
+3465,2026-03-25,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Card
+3466,2026-02-05,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Card
+3467,2026-02-24,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Cash
+3468,2026-05-03,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Cash
+3469,2026-01-05,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Cash
+3470,2026-02-08,Dehiwala,Milk Powder 400g,Groceries,1,950,0.0,Mobile Pay
+3471,2026-06-10,Wellawatte,Notebook,Stationery,3,220,0.0,Cash
+3472,2026-01-18,Wellawatte,Milk Powder 400g,Groceries,5,950,0.05,Cash
+3473,2026-03-16,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Cash
+3474,2026-02-07,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+3475,2026-01-19,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+3476,2026-03-18,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+3477,2026-04-04,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+3478,2026-02-01,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+3479,2026-01-15,Dehiwala,Chocolate Bar,Snacks,1,250,0.0,Cash
+3480,2026-01-25,Dehiwala,Soft Drink 1L,Beverages,2,320,0.05,Cash
+3481,2026-04-28,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Card
+3482,2026-06-04,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Card
+3483,2026-02-02,Wellawatte,Soft Drink 1L,Beverages,1,320,0.05,Mobile Pay
+3484,2026-02-27,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3485,2026-03-03,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+3486,2026-03-06,Colombo 03,Rice 5kg,Groceries,4,1200,0.05,Card
+3487,2026-02-13,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.1,Cash
+3488,2026-01-10,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+3489,2026-04-05,Wellawatte,Notebook,Stationery,2,220,0.0,Cash
+3490,2026-03-06,Colombo 03,Notebook,Stationery,4,220,0.0,Cash
+3491,2026-03-03,Wellawatte,Notebook,Stationery,3,220,0.0,Card
+3492,2026-02-17,Wellawatte,Biscuits Pack,Snacks,1,180,0.1,Card
+3493,2026-06-17,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+3494,2026-04-20,Wellawatte,Biscuits Pack,Snacks,1,180,0.05,Mobile Pay
+3495,2026-03-17,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+3496,2026-02-06,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Card
+3497,2026-05-25,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Mobile Pay
+3498,2026-06-09,Dehiwala,Chocolate Bar,Snacks,5,250,0.05,Cash
+3499,2026-01-06,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Cash
+3500,2026-06-17,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+3501,2026-05-06,Colombo 03,Bottled Water,Beverages,2,100,0.0,Cash
+3502,2026-01-18,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+3503,2026-05-16,Colombo 03,Soap,Personal Care,4,140,0.0,Cash
+3504,2026-01-20,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+3505,2026-01-10,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Card
+3506,2026-01-21,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Card
+3507,2026-03-24,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Card
+3508,2026-04-22,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+3509,2026-03-15,Dehiwala,Milk Powder 400g,Groceries,1,950,0.1,Card
+3510,2026-01-22,Wellawatte,Soft Drink 1L,Beverages,1,320,0.05,Mobile Pay
+3511,2026-02-05,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Mobile Pay
+3512,2026-06-03,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Mobile Pay
+3513,2026-06-23,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+3514,2026-05-16,Wellawatte,Rice 5kg,Groceries,1,1200,0.1,Card
+3515,2026-01-19,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Card
+3516,2026-05-28,Wellawatte,Soft Drink 1L,Beverages,-1,320,0.0,Card
+3517,2026-05-05,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.1,Card
+3518,2026-04-05,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Cash
+3519,2026-01-26,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+3520,2026-06-29,Colombo 03,Bottled Water,Beverages,1,100,0.0,Card
+3521,2026-03-21,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3522,2026-01-08,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+3523,2026-02-07,Dehiwala,Biscuits Pack,Snacks,2,180,0.1,Cash
+3524,2026-03-14,Wellawatte,Soap,Personal Care,5,140,0.0,Mobile Pay
+3525,2026-01-12,Dehiwala,Shampoo,Personal Care,2,650,0.0,Mobile Pay
+3526,2026-02-28,Dehiwala,Notebook,Stationery,4,220,0.05,Card
+3527,2026-03-26,Wellawatte,Soft Drink 1L,Beverages,2,320,0.05,Mobile Pay
+3528,2026-06-20,Colombo 03,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+3529,2026-01-16,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Cash
+3530,2026-04-14,Colombo 03,Soap,Personal Care,3,140,0.0,Cash
+3531,2026-06-14,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+3532,2026-05-26,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+3533,2026-06-16,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Card
+3534,2026-01-31,Colombo 03,Soft Drink 1L,Beverages,2,320,0.1,Cash
+3535,2026-05-25,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+3536,2026-06-26, wellawatte ,Biscuits Pack,Snacks,4,180,0.0,Card
+3537,2026-02-28,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Cash
+3538,2026-03-31,Wellawatte,Shampoo,Personal Care,2,650,0.1,Mobile Pay
+3539,2026-04-06, wellawatte ,Biscuits Pack,Snacks,5,180,0.0,Mobile Pay
+3540,2026-03-30,Dehiwala,Shampoo,Personal Care,4,650,0.0,Card
+3541,2026-02-22,Dehiwala,Chocolate Bar,Snacks,5,250,0.0,Card
+3542,2026-06-24,Wellawatte,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+3543,2026-06-22,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Card
+3544,2026-03-10,Dehiwala,Soap,Personal Care,5,140,0.1,Mobile Pay
+3545,2026-05-25,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Cash
+3546,2026-03-13,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+3547,2026-05-24,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+3548,2026-04-16,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+3549,2026-03-26,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+3550,2026-01-24,Colombo 03,Bottled Water,Beverages,2,100,0.0,Cash
+3551,2026-04-28,Wellawatte,Notebook,Stationery,2,220,0.0,
+3552,2026-02-27,Dehiwala,Bottled Water,Beverages,1,100,0.0,Cash
+3553,2026-02-09,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+3554,2026-02-04,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+3555,2026-06-26,Colombo 03,Shampoo,Personal Care,4,650,0.0,Card
+3556,2026-01-19,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+3557,2026-05-24,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+3558,2026-06-05,Dehiwala,Notebook,Stationery,4,220,0.0,Mobile Pay
+3559,2026-01-06,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+3560,2026-04-17,Colombo 03,Shampoo,Personal Care,1,650,0.05,Cash
+3561,2026-04-14,Dehiwala,Notebook,Stationery,2,220,0.0,Card
+3562,2026-03-06,Colombo 03,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+3563,2026-05-01,Wellawatte,Milk Powder 400g,Groceries,5,950,0.05,Mobile Pay
+3564,2026-03-15,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Card
+3565,2026-03-21,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Card
+3566,2026-03-19,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+3567,2026-05-25,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.05,Card
+3568,2026-04-24,Colombo 03,Bottled Water,Beverages,5,100,0.0,Cash
+3569,2026-03-10,Wellawatte,Soap,Personal Care,3,140,0.0,Cash
+3570,2026-06-16,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Mobile Pay
+3571,2026-05-25,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Mobile Pay
+3572,2026-06-17,Dehiwala,Soft Drink 1L,Beverages,4,320,0.1,Cash
+3573,2026-05-12,Wellawatte,Biscuits Pack,Snacks,5,180,0.05,Cash
+3574,2026-03-12,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Cash
+3575,2026-05-20,Dehiwala,Rice 5kg,Groceries,5,1200,0.1,Cash
+3576,2026-03-01,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+3577,2026-02-18,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Card
+3578,2026-03-23,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3579,2026-06-24,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Cash
+3580,2026-04-13,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+3581,2026-03-11,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Card
+3582,2026-03-25,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+3583,2026-02-22,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+3584,2026-04-29,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+3585,2026-03-05,Dehiwala,Soft Drink 1L,Beverages,2,320,0.05,Card
+3586,2026-04-10,Dehiwala,Soap,Personal Care,1,140,0.0,Cash
+3587,2026-03-08,Dehiwala,Chocolate Bar,Snacks,1,250,0.0,Card
+3588,2026-02-27,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,
+3589,2026-06-24,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Card
+3590,2026-03-04,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,
+3591,2026-01-13,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+3592,2026-03-10,Wellawatte,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+3593,2026-04-06,Dehiwala,Shampoo,Personal Care,4,650,0.05,Card
+3594,2026-01-18,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+3595,2026-02-25,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3596,2026-01-30,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+3597,2026-04-01,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+3598,2026-05-11,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+3599,2026-06-24,Colombo 03,Bottled Water,Beverages,3,100,0.0,Card
+3600,2026-03-12,Wellawatte,Soap,Personal Care,2,140,0.0,Card
+3601,2026-06-05,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+3602,2026-02-08,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Mobile Pay
+3603,2026-05-21,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Card
+3604,2026-04-12,Dehiwala,Biscuits Pack,Snacks,4,180,0.1,Mobile Pay
+3605,2026-05-17,Wellawatte,Soap,Personal Care,4,140,0.0,Mobile Pay
+3606,2026-05-16,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+3607,2026-04-06,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+3608,2026-02-16,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+3609,2026-04-05,Wellawatte,Soap,Personal Care,4,140,0.0,Card
+3610,2026-05-29,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+3611,2026-06-24,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+3612,2026-06-16,Colombo 03,Shampoo,Personal Care,4,650,0.0,Cash
+3613,2026-02-02,Wellawatte,Bottled Water,Beverages,5,100,0.0,Cash
+3614,2026-04-18,Dehiwala,Chocolate Bar,Snacks,4,250,0.0,Cash
+3615,2026-01-19,Dehiwala,Bottled Water,Beverages,4,100,0.0,Mobile Pay
+3616,2026-05-01,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+3617,2026-06-28,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Cash
+3618,2026-01-10,Wellawatte,Soap,Personal Care,1,140,0.0,Card
+3619,2026-04-29,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+3620,2026-06-20,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Cash
+3621,2026-06-02,Dehiwala,Notebook,Stationery,5,220,0.1,Card
+3622,2026-03-12,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+3623,2026-01-19,Colombo 03,Soap,Personal Care,4,140,0.0,Mobile Pay
+3624,2026-06-16,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Card
+3625,2026-06-15,Dehiwala,Notebook,Stationery,4,220,0.0,Mobile Pay
+3626,2026-04-15,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+3627,2026-06-26,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+3628,2026-01-01,Dehiwala,Chocolate Bar,Snacks,4,250,0.05,Card
+3629,2026-04-21,Wellawatte,Shampoo,Personal Care,3,650,0.0,Card
+3630,2026-01-07,Colombo 03,Soap,Personal Care,3,140,0.05,Cash
+3631,2026-06-18,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+3632,2026-05-03,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+3633,2026-06-14,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+3634,2026-04-12,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Mobile Pay
+3635,2026-01-15,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+3636,2026-01-05,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Card
+3637,2026-03-02,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Card
+3638,2026-05-14,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+3639,2026-01-28,Dehiwala,Bottled Water,Beverages,2,100,0.0,Cash
+3640,2026-06-03,Dehiwala,Shampoo,Personal Care,3,650,0.0,Mobile Pay
+3641,2026-02-13,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Card
+3642,2026-03-31,Wellawatte,Chocolate Bar,Snacks,4,250,0.1,Card
+3643,2026-02-06,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Card
+3644,2026-03-25,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Card
+3645,2026-03-23,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+3646,2026-01-01,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Mobile Pay
+3647,2026-04-13,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Cash
+3648,2026-05-22,Wellawatte,Bottled Water,Beverages,-1,100,0.0,Mobile Pay
+3649,2026-06-18,Wellawatte,Biscuits Pack,Snacks,-1,180,0.0,Mobile Pay
+3650,2026-03-01,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Card
+3651,2026-06-08,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Card
+3652,2026-06-08,Colombo 03,Chocolate Bar,Snacks,1,250,0.1,Cash
+3653,2026-06-27,Colombo 03,Biscuits Pack,Snacks,3,180,0.1,Cash
+3654,2026-03-09,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Card
+3655,2026-06-03,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+3656,2026-04-12,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Cash
+3657,2026-01-11,Wellawatte,Soap,Personal Care,2,140,0.0,Mobile Pay
+3658,2026-02-18, wellawatte ,Rice 5kg,Groceries,3,1200,0.0,Cash
+3659,2026-05-01,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+3660,2026-01-29,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3661,2026-03-20,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Card
+3662,2026-05-20,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3663,2026-01-27,Wellawatte,Soap,Personal Care,5,140,0.1,Card
+3664,2026-03-31,Wellawatte,Biscuits Pack,Snacks,2,180,0.1,Card
+3665,2026-02-08,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3666,2026-04-07,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+3667,2026-02-13,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Cash
+3668,2026-06-23,Dehiwala,Biscuits Pack,Snacks,4,180,0.0,Mobile Pay
+3669,2026-01-14,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+3670,2026-06-23,Colombo 03,Chocolate Bar,Snacks,3,250,0.05,Cash
+3671,2026-05-23,Wellawatte,Notebook,Stationery,2,220,0.0,Cash
+3672,2026-06-04,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+3673,2026-06-03,Colombo 03,Notebook,Stationery,5,220,0.1,Card
+3674,2026-02-03,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,
+3675,2026-06-17,Wellawatte,Shampoo,Personal Care,5,650,0.0,Mobile Pay
+3676,2026-04-17,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+3677,2026-06-23,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Card
+3678,2026-06-08,Dehiwala,Notebook,Stationery,3,220,0.0,Card
+3679,2026-04-15,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+3680,2026-03-09,Wellawatte,Soap,Personal Care,1,140,0.0,Card
+3681,2026-01-22,Wellawatte,Bottled Water,Beverages,2,100,0.0,
+3682,2026-01-19,Colombo 03,Milk Powder 400g,Groceries,2,950,0.0,Card
+3683,2026-03-12,Dehiwala,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+3684,2026-05-26,Dehiwala,Chocolate Bar,Snacks,2,250,0.05,Card
+3685,2026-04-01,Dehiwala,Soap,Personal Care,4,140,0.0,Cash
+3686,2026-03-28,Dehiwala,Shampoo,Personal Care,2,650,0.0,Mobile Pay
+3687,2026-02-14,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Cash
+3688,2026-04-12,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Card
+3689,2026-04-25,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Card
+3690,2026-06-26,Colombo 03,Chocolate Bar,Snacks,3,250,0.05,Mobile Pay
+3691,2026-05-12,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+3692,2026-04-20,Colombo 03,Bottled Water,Beverages,5,100,0.0,Cash
+3693,2026-06-13,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Card
+3694,2026-03-18,Wellawatte,Shampoo,Personal Care,5,650,0.0,Cash
+3695,2026-06-18,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+3696,2026-03-08,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Card
+3697,2026-01-24,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+3698,2026-03-17,Colombo 03,Soap,Personal Care,1,140,0.0,Mobile Pay
+3699,2026-01-24,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Cash
+3700,2026-01-22,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Card
+3701,2026-06-08,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Mobile Pay
+3702,2026-05-24,Dehiwala,Shampoo,Personal Care,5,650,0.0,Card
+3703,2026-02-09,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Card
+3704,2026-05-31,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3705,2026-01-13,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+3706,2026-02-21,Wellawatte,Bottled Water,Beverages,1,100,0.0,Cash
+3707,2026-05-08,Colombo 03,Milk Powder 400g,Groceries,5,950,0.0,Cash
+3708,2026-02-24,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+3709,2026-05-12,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Card
+3710,2026-06-07,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+3711,2026-01-12,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+3712,2026-01-05,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Card
+3713,2026-06-19,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+3714,2026-04-04,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,
+3715,2026-04-02,Dehiwala,Soft Drink 1L,Beverages,4,320,0.0,Card
+3716,2026-03-25,Dehiwala,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3717,2026-03-20,Wellawatte,Bottled Water,Beverages,3,100,0.0,Card
+3718,2026-05-05,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Card
+3719,2026-04-15,Colombo 03,Notebook,Stationery,5,220,0.0,Cash
+3720,2026-01-30,Dehiwala,Bottled Water,Beverages,2,100,0.0,Cash
+3721,2026-04-23,Wellawatte,Milk Powder 400g,Groceries,3,950,0.05,Mobile Pay
+3722,2026-05-01,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+3723,2026-01-21,Colombo 03,Biscuits Pack,Snacks,3,180,0.0,Card
+3724,2026-03-09,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Card
+3725,2026-05-23,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+3726,2026-04-22,Wellawatte,Soap,Personal Care,4,140,0.1,Card
+3727,2026-01-25,Colombo 03,Soft Drink 1L,Beverages,4,320,0.1,Card
+3728,2026-01-08,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Cash
+3729,2026-04-15,Colombo 03,Soft Drink 1L,Beverages,5,320,0.0,Mobile Pay
+3730,2026-03-25,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3731,2026-06-22,Dehiwala,Notebook,Stationery,3,220,0.0,Card
+3732,2026-04-05,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+3733,2026-06-17,Dehiwala,Bottled Water,Beverages,2,100,0.0,Cash
+3734,2026-02-08,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+3735,2026-03-22,Dehiwala,Rice 5kg,Groceries,3,1200,0.0,Card
+3736,2026-01-26,Dehiwala,Milk Powder 400g,Groceries,4,950,0.0,Cash
+3737,2026-04-14,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Card
+3738,2026-02-03,Dehiwala,Soap,Personal Care,1,140,0.0,Card
+3739,2026-03-30,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Cash
+3740,2026-03-03,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Card
+3741,2026-02-03,Colombo 03,Shampoo,Personal Care,4,650,0.0,Card
+3742,2026-01-18,Wellawatte,Shampoo,Personal Care,4,650,0.0,Card
+3743,2026-04-03,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Card
+3744,2026-06-20,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Card
+3745,2026-02-05,Wellawatte,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+3746,2026-03-14,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Mobile Pay
+3747,2026-02-10,Wellawatte,Soap,Personal Care,3,140,0.0,Cash
+3748,2026-05-26,Wellawatte,Rice 5kg,Groceries,1,1200,0.05,Cash
+3749,2026-03-16,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Mobile Pay
+3750,2026-06-25,Dehiwala,Shampoo,Personal Care,1,650,0.0,Mobile Pay
+3751,2026-02-14,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Cash
+3752,2026-01-15,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3753,2026-04-15,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3754,2026-04-28,Colombo 03,Chocolate Bar,Snacks,4,250,0.05,Mobile Pay
+3755,2026-06-28,Colombo 03,Shampoo,Personal Care,3,650,0.0,Mobile Pay
+3756,2026-06-06,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+3757,2026-06-09,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Cash
+3758,2026-04-25,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+3759,2026-03-06,Wellawatte,Notebook,Stationery,5,220,0.0,Cash
+3760,2026-03-19,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+3761,2026-01-25,Wellawatte,Notebook,Stationery,2,220,0.0,Cash
+3762,2026-03-19,Colombo 03,Soap,Personal Care,2,140,0.0,Card
+3763,2026-03-07,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+3764,2026-01-07,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+3765,2026-02-06,Dehiwala,Bottled Water,Beverages,3,100,0.0,Cash
+3766,2026-04-07,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+3767,2026-03-08,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Cash
+3768,2026-06-28,Dehiwala,Shampoo,Personal Care,-1,650,0.1,Cash
+3769,2026-03-28,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+3770,2026-06-22,Wellawatte,Bottled Water,Beverages,3,100,0.0,Cash
+3771,2026-04-29,Wellawatte,Notebook,Stationery,2,220,0.0,Cash
+3772,2026-01-08,Colombo 03,Chocolate Bar,Snacks,1,250,0.1,Card
+3773,2026-02-06,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+3774,2026-05-08,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+3775,2026-04-09,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+3776,2026-02-24,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Cash
+3777,2026-04-04,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Card
+3778,2026-06-12,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+3779,2026-03-11,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.05,Mobile Pay
+3780,2026-01-09,Dehiwala,Bottled Water,Beverages,1,100,0.0,Cash
+3781,2026-02-25,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Card
+3782,2026-06-18,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Card
+3783,2026-05-18,Colombo 03,Soft Drink 1L,Beverages,5,320,0.1,Card
+3784,2026-05-31,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Mobile Pay
+3785,2026-06-14,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+3786,2026-01-22,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3787,2026-02-20,Colombo 03,Soap,Personal Care,3,140,0.0,Mobile Pay
+3788,2026-01-11,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+3789,2026-01-01,Dehiwala,Notebook,Stationery,3,220,0.0,Cash
+3790,2026-05-31,Wellawatte,Soft Drink 1L,Beverages,1,320,0.05,Card
+3791,2026-06-18,Colombo 03,Rice 5kg,Groceries,4,1200,0.05,Card
+3792,2026-01-29,Colombo 03,Rice 5kg,Groceries,4,1200,0.05,Card
+3793,2026-05-10,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Mobile Pay
+3794,2026-04-07,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+3795,2026-01-13,Colombo 03,Shampoo,Personal Care,1,650,0.0,Cash
+3796,2026-06-14,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Card
+3797,2026-06-06,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+3798,2026-04-13,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Cash
+3799,2026-05-08,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Mobile Pay
+3800,2026-03-13,Wellawatte,Bottled Water,Beverages,1,100,0.0,Card
+3801,2026-05-23,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Cash
+3802,2026-03-22,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+3803,2026-06-28,Colombo 03,Notebook,Stationery,3,220,0.0,Cash
+3804,2026-01-12,Colombo 03,Biscuits Pack,Snacks,1,180,0.0,Cash
+3805,2026-01-31,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Card
+3806,2026-06-24,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Card
+3807,2026-02-21,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Card
+3808,2026-02-25,Colombo 03,Biscuits Pack,Snacks,4,180,0.0,Cash
+3809,2026-05-23,Wellawatte,Soap,Personal Care,5,140,0.05,Card
+3810,2026-02-04,Dehiwala,Soft Drink 1L,Beverages,3,320,0.05,Cash
+3811,2026-04-03,Dehiwala,Chocolate Bar,Snacks,2,250,0.05,Mobile Pay
+3812,2026-02-21,Colombo 03,Shampoo,Personal Care,5,650,0.1,Cash
+3813,2026-02-05,Dehiwala,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+3814,2026-06-23,Dehiwala,Shampoo,Personal Care,4,650,0.1,Cash
+3815,2026-02-05,Colombo 03,Rice 5kg,Groceries,1,1200,0.1,Cash
+3816,2026-01-17,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+3817,2026-05-02,Colombo 03,Soap,Personal Care,3,140,0.05,Card
+3818,2026-06-06,Wellawatte,Shampoo,Personal Care,2,650,0.0,Mobile Pay
+3819,2026-01-23,Wellawatte,Soap,Personal Care,4,140,0.0,Card
+3820,2026-05-08,Colombo 03,Biscuits Pack,Snacks,1,180,0.05,Cash
+3821,2026-04-08,Dehiwala,Shampoo,Personal Care,4,650,0.0,Cash
+3822,2026-05-30,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Card
+3823,2026-01-23, wellawatte ,Soft Drink 1L,Beverages,3,320,0.0,Cash
+3824,2026-06-25,Colombo 03,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+3825,2026-04-22,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.05,Cash
+3826,2026-06-01,Wellawatte,Soft Drink 1L,Beverages,3,320,0.05,Card
+3827,2026-03-07,Colombo 03,Rice 5kg,Groceries,3,1200,0.0,Mobile Pay
+3828,2026-06-19,Wellawatte,Bottled Water,Beverages,2,100,0.1,Cash
+3829,2026-04-23,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+3830,2026-01-23,Wellawatte,Soap,Personal Care,2,140,0.1,Mobile Pay
+3831,2026-06-16,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Cash
+3832,2026-05-24,Wellawatte,Soap,Personal Care,3,140,0.0,Card
+3833,2026-02-24,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Mobile Pay
+3834,2026-04-09,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Cash
+3835,2026-03-11,Wellawatte,Shampoo,Personal Care,5,650,0.0,Mobile Pay
+3836,2026-04-08,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+3837,2026-06-23,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Card
+3838,2026-06-11,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,
+3839,2026-02-08,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Card
+3840,2026-06-24,Wellawatte,Shampoo,Personal Care,2,650,0.0,Cash
+3841,2026-03-20,Dehiwala,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3842,2026-05-07,Dehiwala,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3843,2026-05-18,Colombo 03,Soft Drink 1L,Beverages,4,320,0.0,Cash
+3844,2026-03-28,Colombo 03,Cooking Oil 1L,Groceries,1,1050,0.0,Card
+3845,2026-03-24,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+3846,2026-03-24,Colombo 03,Notebook,Stationery,4,220,0.0,Cash
+3847,2026-06-05,Dehiwala,Bottled Water,Beverages,5,100,0.05,Cash
+3848,2026-03-11,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+3849,2026-02-20,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Cash
+3850,2026-03-07,Wellawatte,Shampoo,Personal Care,3,650,0.1,Cash
+3851,2026-02-05,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Card
+3852,2026-03-12,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Card
+3853,2026-01-21,Wellawatte,Soft Drink 1L,Beverages,3,320,0.0,Card
+3854,2026-01-17,Dehiwala,Rice 5kg,Groceries,5,1200,0.0,Cash
+3855,2026-05-11,Wellawatte,Soap,Personal Care,4,140,0.0,Mobile Pay
+3856,2026-01-14,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+3857,2026-04-13,Wellawatte,Notebook,Stationery,4,220,0.05,Card
+3858,2026-05-21, wellawatte ,Biscuits Pack,Snacks,5,180,0.1,Cash
+3859,2026-05-11,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+3860,2026-03-22,Colombo 03,Bottled Water,Beverages,1,100,0.0,Cash
+3861,2026-02-04,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3862,2026-06-17,Dehiwala,Soft Drink 1L,Beverages,5,320,0.0,Card
+3863,2026-05-31,Dehiwala,Soft Drink 1L,Beverages,4,320,0.05,Cash
+3864,2026-04-21,Dehiwala,Notebook,Stationery,2,220,0.0,Cash
+3865,2026-01-16,Wellawatte,Bottled Water,Beverages,5,100,0.0,Cash
+3866,2026-01-07,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Cash
+3867,2026-02-26,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+3868,2026-01-29,Dehiwala,Soft Drink 1L,Beverages,2,320,0.0,Cash
+3869,2026-06-04,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Card
+3870,2026-02-07,Wellawatte,Biscuits Pack,Snacks,2,180,0.0,Cash
+3871,2026-02-20,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+3872,2026-06-25,Colombo 03,Rice 5kg,Groceries,3,1200,0.05,Mobile Pay
+3873,2026-05-28,Colombo 03,Chocolate Bar,Snacks,-1,250,0.0,Mobile Pay
+3874,2026-02-09,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Card
+3875,2026-03-11,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Cash
+3876,2026-04-03,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,
+3877,2026-04-30,Dehiwala,Bottled Water,Beverages,4,100,0.05,Mobile Pay
+3878,2026-06-18,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+3879,2026-06-06,Wellawatte,Soap,Personal Care,5,140,0.0,Cash
+3880,2026-06-25,Colombo 03,Rice 5kg,Groceries,5,1200,0.0,Card
+3881,2026-01-08,Colombo 03,Chocolate Bar,Snacks,2,250,0.0,Cash
+3882,2026-02-12,Dehiwala,Biscuits Pack,Snacks,4,180,0.1,Card
+3883,2026-04-12,Colombo 03,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3884,2026-01-09,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Cash
+3885,2026-03-05,Wellawatte,Shampoo,Personal Care,4,650,0.0,Card
+3886,2026-01-28,Wellawatte,Soap,Personal Care,1,140,0.0,Card
+3887,2026-06-17,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Card
+3888,2026-01-12,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Mobile Pay
+3889,2026-01-27,Dehiwala,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+3890,2026-02-05,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+3891,2026-01-27,Colombo 03,Cooking Oil 1L,Groceries,3,1050,0.0,Mobile Pay
+3892,2026-04-13,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+3893,2026-03-07,Colombo 03,Chocolate Bar,Snacks,1,250,0.0,Cash
+3894,2026-06-14,Dehiwala,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+3895,2026-02-16,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+3896,2026-04-07,Wellawatte,Biscuits Pack,Snacks,4,180,0.0,Mobile Pay
+3897,2026-04-29,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3898,2026-04-23,Wellawatte,Bottled Water,Beverages,2,100,0.0,Cash
+3899,2026-05-24,Wellawatte,Milk Powder 400g,Groceries,4,950,0.0,Cash
+3900,2026-02-06,Dehiwala,Bottled Water,Beverages,4,100,0.0,Card
+3901,2026-04-02,Wellawatte,Shampoo,Personal Care,5,650,0.0,Mobile Pay
+3902,2026-05-25,Wellawatte,Bottled Water,Beverages,2,100,0.05,Cash
+3903,2026-06-05,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Cash
+3904,2026-04-22,Wellawatte,Cooking Oil 1L,Groceries,3,1050,0.0,Cash
+3905,2026-04-28,Wellawatte,Chocolate Bar,Snacks,3,250,0.1,Cash
+3906,2026-06-05,Colombo 03,Soft Drink 1L,Beverages,3,320,0.0,Card
+3907,2026-04-23,Colombo 03,Soap,Personal Care,5,140,0.0,Card
+3908,2026-06-20,Dehiwala,Biscuits Pack,Snacks,1,180,0.05,Cash
+3909,2026-01-23,Wellawatte,Soap,Personal Care,3,140,0.0,Cash
+3910,2026-03-04,Colombo 03,Milk Powder 400g,Groceries,3,950,0.0,Card
+3911,2026-01-21,Dehiwala,Biscuits Pack,Snacks,2,180,0.0,Cash
+3912,2026-01-17,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+3913,2026-03-26,Dehiwala,Bottled Water,Beverages,5,100,0.0,Card
+3914,2026-02-10,Wellawatte,Milk Powder 400g,Groceries,3,950,0.0,Cash
+3915,2026-03-15,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3916,2026-03-20,Dehiwala,Bottled Water,Beverages,1,100,0.0,Cash
+3917,2026-04-22,Dehiwala,Chocolate Bar,Snacks,3,250,0.0,Card
+3918,2026-06-20,Colombo 03,Rice 5kg,Groceries,4,1200,0.0,Cash
+3919,2026-06-02,Dehiwala,Rice 5kg,Groceries,2,1200,0.05,Mobile Pay
+3920,2026-03-10,Wellawatte,Chocolate Bar,Snacks,2,250,0.0,Cash
+3921,2026-02-28,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+3922,2026-05-19,Colombo 03,Milk Powder 400g,Groceries,1,950,0.0,Card
+3923,2026-01-23,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Cash
+3924,2026-04-08,Dehiwala,Cooking Oil 1L,Groceries,1,1050,0.0,Cash
+3925,2026-03-18,Wellawatte,Soft Drink 1L,Beverages,5,320,0.0,Cash
+3926,2026-02-02,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Card
+3927,2026-04-21,Wellawatte,Milk Powder 400g,Groceries,1,950,0.0,Cash
+3928,2026-02-27,Colombo 03,Milk Powder 400g,Groceries,2,950,0.1,Mobile Pay
+3929,2026-02-03,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+3930,2026-04-28,Dehiwala,Rice 5kg,Groceries,4,1200,0.0,Cash
+3931,2026-02-01, wellawatte ,Biscuits Pack,Snacks,2,180,0.0,Cash
+3932,2026-05-02,Colombo 03,Soap,Personal Care,2,140,0.0,Cash
+3933,2026-01-30,Wellawatte,Shampoo,Personal Care,1,650,0.0,Mobile Pay
+3934,2026-03-20,Colombo 03,Biscuits Pack,Snacks,4,180,0.1,Cash
+3935,2026-05-26,Dehiwala,Soft Drink 1L,Beverages,1,320,0.05,Mobile Pay
+3936,2026-02-11,Colombo 03,Soft Drink 1L,Beverages,2,320,0.1,Cash
+3937,2026-05-19,Dehiwala,Shampoo,Personal Care,2,650,0.0,Card
+3938,2026-05-10,Dehiwala,Cooking Oil 1L,Groceries,4,1050,0.0,Cash
+3939,2026-06-12,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Card
+3940,2026-01-31,Colombo 03,Biscuits Pack,Snacks,4,180,0.1,Cash
+3941,2026-05-09,Colombo 03,Rice 5kg,Groceries,2,1200,0.0,Card
+3942,2026-06-18,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Mobile Pay
+3943,2026-05-18,Wellawatte,Soap,Personal Care,2,140,0.0,Card
+3944,2026-02-03,Wellawatte,Soap,Personal Care,1,140,0.0,Cash
+3945,2026-05-28,Wellawatte,Rice 5kg,Groceries,4,1200,0.0,Card
+3946,2026-01-20,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+3947,2026-04-16,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+3948,2026-03-31,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Cash
+3949,2026-04-06,Colombo 03,Soft Drink 1L,Beverages,1,320,0.0,Mobile Pay
+3950,2026-04-04,Wellawatte,Rice 5kg,Groceries,5,1200,0.0,Cash
+3951,2026-01-06,Dehiwala,Shampoo,Personal Care,4,650,0.0,Card
+3952,2026-04-02,Wellawatte,Notebook,Stationery,2,220,0.0,Card
+3953,2026-06-18,Wellawatte,Soft Drink 1L,Beverages,4,320,0.0,Cash
+3954,2026-03-20,Dehiwala,Bottled Water,Beverages,4,100,0.1,Cash
+3955,2026-02-19,Dehiwala,Chocolate Bar,Snacks,2,250,0.0,Card
+3956,2026-06-29,Colombo 03,Biscuits Pack,Snacks,2,180,0.0,Cash
+3957,2026-01-18,Dehiwala,Milk Powder 400g,Groceries,5,950,0.0,Cash
+3958,2026-03-29,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Cash
+3959,2026-04-03,Dehiwala,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+3960,2026-03-28,Wellawatte,Shampoo,Personal Care,4,650,0.0,Cash
+3961,2026-06-15,Colombo 03,Biscuits Pack,Snacks,5,180,0.0,Cash
+3962,2026-03-17,Wellawatte,Biscuits Pack,Snacks,3,180,0.0,Cash
+3963,2026-06-25,Dehiwala,Biscuits Pack,Snacks,1,180,0.0,Cash
+3964,2026-01-13,Wellawatte,Notebook,Stationery,3,220,0.0,Mobile Pay
+3965,2026-05-13,Wellawatte,Milk Powder 400g,Groceries,2,950,0.0,Card
+3966,2026-04-17,Wellawatte,Milk Powder 400g,Groceries,5,950,0.0,Card
+3967,2026-02-13,Colombo 03,Milk Powder 400g,Groceries,4,950,0.0,Card
+3968,2026-02-11,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Cash
+3969,2026-05-10,Colombo 03,Notebook,Stationery,4,220,0.05,Card
+3970,2026-04-25,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.0,Mobile Pay
+3971,2026-04-21,Dehiwala,Soap,Personal Care,4,140,0.05,Card
+3972,2026-01-10,Wellawatte,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+3973,2026-04-18,Dehiwala,Soft Drink 1L,Beverages,3,320,0.05,Cash
+3974,2026-06-26,Wellawatte,Rice 5kg,Groceries,1,1200,0.0,Mobile Pay
+3975,2026-01-04,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+3976,2026-03-26,Wellawatte,Soft Drink 1L,Beverages,2,320,0.0,Card
+3977,2026-03-30,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Cash
+3978,2026-06-11,Colombo 03,Cooking Oil 1L,Groceries,5,1050,0.05,Card
+3979,2026-02-20,Wellawatte,Shampoo,Personal Care,5,650,0.0,Mobile Pay
+3980,2026-03-27,Dehiwala,Notebook,Stationery,3,220,0.0,Card
+3981,2026-05-10,Colombo 03,Chocolate Bar,Snacks,4,250,0.0,Cash
+3982,2026-01-11,Wellawatte,Soft Drink 1L,Beverages,1,320,0.0,Card
+3983,2026-05-25,Colombo 03,Shampoo,Personal Care,3,650,0.0,Mobile Pay
+3984,2026-05-28,Wellawatte,Cooking Oil 1L,Groceries,4,1050,0.05,Card
+3985,2026-05-10,Wellawatte,Soap,Personal Care,4,140,0.0,Mobile Pay
+3986,2026-04-27,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Mobile Pay
+3987,2026-05-15,Wellawatte,Bottled Water,Beverages,3,100,0.0,Mobile Pay
+3988,2026-05-21,Wellawatte,Rice 5kg,Groceries,5,1200,0.1,Cash
+3989,2026-06-12,Dehiwala,Cooking Oil 1L,Groceries,5,1050,0.0,Cash
+3990,2026-03-19,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Mobile Pay
+3991,2026-03-24,Dehiwala,Chocolate Bar,Snacks,1,250,0.05,Mobile Pay
+3992,2026-04-25,Wellawatte,Soap,Personal Care,2,140,0.0,Cash
+3993,2026-02-04,Dehiwala,Notebook,Stationery,4,220,0.0,Cash
+3994,2026-06-04,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Cash
+3995,2026-05-19,Wellawatte,Cooking Oil 1L,Groceries,5,1050,0.0,Card
+3996,2026-04-24,Dehiwala,Biscuits Pack,Snacks,5,180,0.1,Mobile Pay
+3997,2026-02-24,Wellawatte,Chocolate Bar,Snacks,1,250,0.05,Card
+3998,2026-03-04,Wellawatte,Chocolate Bar,Snacks,5,250,0.0,Cash
+3999,2026-03-20,Dehiwala,Soap,Personal Care,2,140,0.1,Cash
+4000,2026-04-30,Colombo 03,Bottled Water,Beverages,5,100,0.0,Mobile Pay
+2958,2026-04-06,Colombo 03,Soap,Personal Care,3,140,0.0,Cash
+3088,2026-04-30,Colombo 03,Chocolate Bar,Snacks,3,250,0.0,Cash
+2395,2026-02-08,Colombo 03,Notebook,Stationery,2,220,0.05,Cash
+2521,2026-06-05,Dehiwala,Biscuits Pack,Snacks,5,180,0.0,Card
+2099,2026-01-08,Wellawatte,Notebook,Stationery,4,220,0.0,Card
+1394,2026-04-18,Wellawatte,Rice 5kg,Groceries,3,1200,0.0,Cash
+1029,2026-04-09,Wellawatte,Milk Powder 400g,Groceries,3,950,0.1,Cash
+1100,2026-01-26,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Card
+1352,2026-01-09,Colombo 03,Soap,Personal Care,1,140,0.05,Card
+3021,2026-02-24,Wellawatte,Chocolate Bar,Snacks,3,250,0.0,Card
+2353,2026-03-31,Colombo 03,Shampoo,Personal Care,2,650,0.1,Card
+2145,2026-03-01,Colombo 03,Cooking Oil 1L,Groceries,2,1050,0.05,Cash
+3856,2026-01-14,Wellawatte,Bottled Water,Beverages,5,100,0.0,Card
+2226,2026-06-24,Colombo 03,Bottled Water,Beverages,4,100,0.0,Cash
+1298,2026-03-21,Dehiwala,Cooking Oil 1L,Groceries,2,1050,0.0,Cash
+2786,2026-02-13,Dehiwala,Soft Drink 1L,Beverages,5,320,0.1,Card
+1127,2026-01-15,Wellawatte,Biscuits Pack,Snacks,5,180,0.0,Cash
+3758,2026-04-25,Wellawatte,Chocolate Bar,Snacks,4,250,0.0,Mobile Pay
+2597,2026-04-29,Wellawatte,Rice 5kg,Groceries,2,1200,0.0,Cash
+3028,2026-06-21,Dehiwala,Milk Powder 400g,Groceries,-1,950,0.0,Card
